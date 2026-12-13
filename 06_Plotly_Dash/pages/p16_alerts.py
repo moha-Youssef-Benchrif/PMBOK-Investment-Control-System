@@ -7,7 +7,10 @@ from models import rules as RL
 ID, TITLE = "alerts", "16. Alertes"
 
 
-def fmtv(r): return pc(r.value) if "%" in r.fmt else fr(r.value, 2)
+def fmtx(x, f): return pc(x) if "%" in f else fr(x, 2)     # même format pour la valeur et les deux seuils
+
+
+def fmtv(r): return fmtx(r.value, r.fmt)
 
 
 def layout(R, scen, theme):
@@ -24,5 +27,5 @@ def register(app):
         al = dsv.alerts(dsv.get_results())
         if st != "Tous": al = al[al.status == st]
         if dm != "Tous": al = al[al.domain == dm]
-        al = al.assign(valeur=[fmtv(r) for r in al.itertuples()]).sort_values("rank")
+        al = al.assign(valeur=[fmtv(r) for r in al.itertuples()], warn=[fmtx(r.warn, r.fmt) for r in al.itertuples()], crit=[fmtx(r.crit, r.fmt) for r in al.itertuples()]).sort_values("rank")
         return table(al[["id", "domain", "indicator", "valeur", "warn", "crit", "status", "recommendation"]], status_col="status", page_size=10)

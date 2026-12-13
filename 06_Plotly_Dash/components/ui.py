@@ -45,7 +45,7 @@ def section(title, *children, sub=None):
     return html.Div([html.H2(title), html.P(sub, className="sub") if sub else None, *children], className="page")
 
 
-HEADERS_FR = {"id": "Réf.", "domain": "Domaine", "indicator": "Indicateur", "value": "Valeur", "status": "Statut", "recommendation": "Action recommandée", "warn": "Seuil attention", "crit": "Seuil critique",
+HEADERS_FR = {"id": "Réf.", "domain": "Domaine", "indicator": "Indicateur", "value": "Valeur", "valeur": "Valeur", "status": "Statut", "recommendation": "Action recommandée", "warn": "Seuil attention", "crit": "Seuil critique",
               "name": "Libellé", "category": "Catégorie", "p_inh": "P. inhérente", "p_res": "P. résiduelle", "score": "Score inhérent", "score_res": "Score résiduel",
               "emv_inh": "EMV inhérente", "emv_res": "EMV résiduelle", "strategy": "Stratégie", "owner": "Responsable"}
 
