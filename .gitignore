@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Systèmes / éditeurs
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+
+# Archives générées (le dépôt contient déjà les fichiers sources)
+*.zip

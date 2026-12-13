@@ -1,0 +1,24 @@
+:root{--bg:#F8FAFC;--card:#FFFFFF;--fg:#0B1220;--mut:#64748B;--line:#E2E8F0;--blue:#2563EB;--cyan:#06B6D4}
+body{margin:0;font-family:"Segoe UI",Calibri,sans-serif;background:var(--bg);color:var(--fg)}
+.dark{--bg:#0B1220;--card:#111B2E;--fg:#E2E8F0;--mut:#94A3B8;--line:#1E293B}
+.app{min-height:100vh;background:var(--bg);color:var(--fg);display:flex}
+.side{width:250px;min-width:250px;background:#0B1220;color:#CBD5E1;padding:14px 10px;position:sticky;top:0;height:100vh;overflow-y:auto;box-sizing:border-box}
+.side h1{font-size:15px;color:#fff;margin:4px 8px 2px}.side .tag{font-size:11px;color:#06B6D4;margin:0 8px 12px}
+.side a{display:block;color:#CBD5E1;text-decoration:none;padding:6px 10px;border-radius:6px;font-size:13px;margin:1px 0;cursor:pointer}
+.side a:hover{background:#1E293B}.side a.active{background:#2563EB;color:#fff;font-weight:600}
+.main{flex:1;padding:14px 22px;min-width:0}
+.bar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin-bottom:12px}
+.bar label{font-size:12px;color:var(--mut);margin-right:6px}
+.page h2{margin:6px 0 2px;font-size:24px}.sub{color:var(--mut);margin:0 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px;margin:10px 0}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:8px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:10px;padding:10px 14px}
+.kpi-v{font-size:24px;font-weight:700}.kpi-l{font-size:12px;color:var(--mut)}.kpi-s{font-size:12px;font-weight:600}
+.note{background:rgba(37,99,235,.08);border:1px solid rgba(37,99,235,.35);border-radius:10px;padding:10px 14px;margin:10px 0;font-size:14px}
+.lec{color:var(--blue)}.rec{color:#10B981}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:1100px){.grid2{grid-template-columns:1fr}.side{display:none}}
+.btn{background:var(--blue);color:#fff;border:0;border-radius:8px;padding:7px 14px;cursor:pointer;font-weight:600}
+.badge{display:inline-block;padding:2px 10px;border-radius:12px;color:#fff;font-weight:700;font-size:12px}
+.footer{font-size:11px;color:var(--mut);margin-top:18px}
+.dash-dropdown,.dash-dropdown *{color:#0B1220}.dash-dropdown{background:#fff}
+input[type=number]{background:#fff;color:#0B1220;border:1px solid #CBD5E1;border-radius:6px;padding:3px 6px}

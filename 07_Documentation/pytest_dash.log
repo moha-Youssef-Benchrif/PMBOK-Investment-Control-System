@@ -1,0 +1,49 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.1.1, pluggy-1.7.0 -- <utilisateur>\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\python.exe
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: <utilisateur>\AppData\Local\Temp\claude\s\304678546676\scratchpad\PMIS\06_Plotly_Dash
+plugins: anyio-4.15.1, dash-4.5.2, hypothesis-6.170.35, platformdirs-4.14.9, cov-7.1.0
+collecting ... collected 39 items
+
+tests/test_app.py::test_sixteen_modules PASSED                           [  2%]
+tests/test_app.py::test_every_page_renders[light-Pessimiste] PASSED      [  5%]
+tests/test_app.py::test_every_page_renders[light-Central] PASSED         [  7%]
+tests/test_app.py::test_every_page_renders[light-Optimiste] PASSED       [ 10%]
+tests/test_app.py::test_every_page_renders[dark-Pessimiste] PASSED       [ 12%]
+tests/test_app.py::test_every_page_renders[dark-Central] PASSED          [ 15%]
+tests/test_app.py::test_every_page_renders[dark-Optimiste] PASSED        [ 17%]
+tests/test_app.py::test_theme_callback PASSED                            [ 20%]
+tests/test_app.py::test_page_router_callback PASSED                      [ 23%]
+tests/test_app.py::test_unknown_page PASSED                              [ 25%]
+tests/test_app.py::test_audit_filter PASSED                              [ 28%]
+tests/test_app.py::test_schedule_probability PASSED                      [ 30%]
+tests/test_app.py::test_procurement_reweighting PASSED                   [ 33%]
+tests/test_app.py::test_sensitivity_simulator PASSED                     [ 35%]
+tests/test_app.py::test_risk_view PASSED                                 [ 38%]
+tests/test_app.py::test_alerts_filter PASSED                             [ 41%]
+tests/test_app.py::test_montecarlo_rerun PASSED                          [ 43%]
+tests/test_app.py::test_export_download PASSED                           [ 46%]
+tests/test_excel_import.py::test_workbook_reconciles_with_model PASSED   [ 48%]
+tests/test_excel_import.py::test_garbage_file_is_rejected PASSED         [ 51%]
+tests/test_models.py::test_cpm_and_critical_path PASSED                  [ 53%]
+tests/test_models.py::test_pert_probability_is_a_probability PASSED      [ 56%]
+tests/test_models.py::test_evm_identities PASSED                         [ 58%]
+tests/test_models.py::test_budget_levels PASSED                          [ 61%]
+tests/test_models.py::test_activity_budgets_sum_to_bac PASSED            [ 64%]
+tests/test_models.py::test_wacc PASSED                                   [ 66%]
+tests/test_models.py::test_scenarios_are_ordered_and_consistent PASSED   [ 69%]
+tests/test_models.py::test_closed_form_matches_central PASSED            [ 71%]
+tests/test_models.py::test_montecarlo_is_reproducible PASSED             [ 74%]
+tests/test_models.py::test_montecarlo_stats PASSED                       [ 76%]
+tests/test_models.py::test_risks PASSED                                  [ 79%]
+tests/test_models.py::test_supplier_weights_sum_to_one PASSED            [ 82%]
+tests/test_models.py::test_supplier_ranking PASSED                       [ 84%]
+tests/test_models.py::test_rules_contract PASSED                         [ 87%]
+tests/test_models.py::test_rules_thresholds_monotone PASSED              [ 89%]
+tests/test_models.py::test_audit_detects_wrong_npvs PASSED               [ 92%]
+tests/test_services.py::test_kpis PASSED                                 [ 94%]
+tests/test_services.py::test_excel_export PASSED                         [ 97%]
+tests/test_services.py::test_csv_export PASSED                           [100%]
+
+============================= 39 passed in 6.44s ==============================

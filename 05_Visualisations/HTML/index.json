@@ -1,0 +1,52 @@
+[
+ {
+  "file": "i01_sunburst_budget.html",
+  "title": "Sunburst du budget par phase et lot (MAD)",
+  "note": "Drill-down : cliquer sur une phase."
+ },
+ {
+  "file": "i02_treemap_budget.html",
+  "title": "Treemap du budget (couleur = facteur de coût prévisionnel k)",
+  "note": "Rouge = lots dont le coût prévisionnel dépasse le budget."
+ },
+ {
+  "file": "i03_gantt.html",
+  "title": "Gantt prévisionnel actualisé (chemin critique en rouge)",
+  "note": "Ligne verticale = date d'état (semaine 39)."
+ },
+ {
+  "file": "i04_courbes_S.html",
+  "title": "Courbes en S : PV, EV, AC",
+  "note": "Survol pour lire les valeurs mensuelles."
+ },
+ {
+  "file": "i05_tornado.html",
+  "title": "Tornado de sensibilité de la VAN",
+  "note": "Base = VAN centrale ; variations définies dans models/analysis.py."
+ },
+ {
+  "file": "i06_monte_carlo_van.html",
+  "title": "Monte Carlo : distribution de la VAN (n = 10 000  P(VAN<0) = 46.4%)",
+  "note": "10 000 tirages, graine 20260105, corrélations par copule gaussienne."
+ },
+ {
+  "file": "i07_matrice_risques.html",
+  "title": "Matrice des risques 5×5 (risque inhérent)",
+  "note": "Survol : intitulé, propriétaire, EMV."
+ },
+ {
+  "file": "i08_surface_van.html",
+  "title": "Surface de VAN : prix × occupation",
+  "note": "Faire pivoter la surface avec la souris."
+ },
+ {
+  "file": "i09_parties_prenantes.html",
+  "title": "Matrice pouvoir / intérêt (couleur = écart d'engagement)",
+  "note": "Taille = priorité."
+ },
+ {
+  "file": "i10_scenarios.html",
+  "title": "VAN par scénario",
+  "note": "Pessimiste / central / optimiste."
+ }
+]

@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="684pt" height="328.65975pt" viewBox="0 0 684 328.65975" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T00:27:45.914631</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 328.65975 
+L 684 328.65975 
+L 684 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 47.376 75.97143 
+L 208.08 75.97143 
+Q 221.472 75.97143 221.472 69.98391 
+L 221.472 52.02135 
+Q 221.472 46.03383 208.08 46.03383 
+L 47.376 46.03383 
+Q 33.984 46.03383 33.984 52.02135 
+L 33.984 69.98391 
+Q 33.984 75.97143 47.376 75.97143 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #2563eb; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 54.072 117.88407 
+L 201.384 117.88407 
+Q 214.776 117.88407 214.776 111.89655 
+L 214.776 93.93399 
+Q 214.776 87.94647 201.384 87.94647 
+L 54.072 87.94647 
+Q 40.68 87.94647 40.68 93.93399 
+L 40.68 111.89655 
+Q 40.68 117.88407 54.072 117.88407 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 54.072 156.80295 
+L 201.384 156.80295 
+Q 214.776 156.80295 214.776 150.81543 
+L 214.776 132.85287 
+Q 214.776 126.86535 201.384 126.86535 
+L 54.072 126.86535 
+Q 40.68 126.86535 40.68 132.85287 
+L 40.68 150.81543 
+Q 40.68 156.80295 54.072 156.80295 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 54.072 195.72183 
+L 201.384 195.72183 
+Q 214.776 195.72183 214.776 189.73431 
+L 214.776 171.77175 
+Q 214.776 165.78423 201.384 165.78423 
+L 54.072 165.78423 
+Q 40.68 165.78423 40.68 171.77175 
+L 40.68 189.73431 
+Q 40.68 195.72183 54.072 195.72183 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 54.072 234.64071 
+L 201.384 234.64071 
+Q 214.776 234.64071 214.776 228.65319 
+L 214.776 210.69063 
+Q 214.776 204.70311 201.384 204.70311 
+L 54.072 204.70311 
+Q 40.68 204.70311 40.68 210.69063 
+L 40.68 228.65319 
+Q 40.68 234.64071 54.072 234.64071 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 54.072 273.55959 
+L 201.384 273.55959 
+Q 214.776 273.55959 214.776 267.57207 
+L 214.776 249.60951 
+Q 214.776 243.62199 201.384 243.62199 
+L 54.072 243.62199 
+Q 40.68 243.62199 40.68 249.60951 
+L 40.68 267.57207 
+Q 40.68 273.55959 54.072 273.55959 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 268.344 75.97143 
+L 429.048 75.97143 
+Q 442.44 75.97143 442.44 69.98391 
+L 442.44 52.02135 
+Q 442.44 46.03383 429.048 46.03383 
+L 268.344 46.03383 
+Q 254.952 46.03383 254.952 52.02135 
+L 254.952 69.98391 
+Q 254.952 75.97143 268.344 75.97143 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #06b6d4; stroke: #06b6d4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 275.04 117.88407 
+L 422.352 117.88407 
+Q 435.744 117.88407 435.744 111.89655 
+L 435.744 93.93399 
+Q 435.744 87.94647 422.352 87.94647 
+L 275.04 87.94647 
+Q 261.648 87.94647 261.648 93.93399 
+L 261.648 111.89655 
+Q 261.648 117.88407 275.04 117.88407 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #06b6d4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 275.04 156.80295 
+L 422.352 156.80295 
+Q 435.744 156.80295 435.744 150.81543 
+L 435.744 132.85287 
+Q 435.744 126.86535 422.352 126.86535 
+L 275.04 126.86535 
+Q 261.648 126.86535 261.648 132.85287 
+L 261.648 150.81543 
+Q 261.648 156.80295 275.04 156.80295 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #06b6d4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 275.04 195.72183 
+L 422.352 195.72183 
+Q 435.744 195.72183 435.744 189.73431 
+L 435.744 171.77175 
+Q 435.744 165.78423 422.352 165.78423 
+L 275.04 165.78423 
+Q 261.648 165.78423 261.648 171.77175 
+L 261.648 189.73431 
+Q 261.648 195.72183 275.04 195.72183 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #06b6d4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 275.04 234.64071 
+L 422.352 234.64071 
+Q 435.744 234.64071 435.744 228.65319 
+L 435.744 210.69063 
+Q 435.744 204.70311 422.352 204.70311 
+L 275.04 204.70311 
+Q 261.648 204.70311 261.648 210.69063 
+L 261.648 228.65319 
+Q 261.648 234.64071 275.04 234.64071 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #06b6d4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 275.04 273.55959 
+L 422.352 273.55959 
+Q 435.744 273.55959 435.744 267.57207 
+L 435.744 249.60951 
+Q 435.744 243.62199 422.352 243.62199 
+L 275.04 243.62199 
+Q 261.648 243.62199 261.648 249.60951 
+L 261.648 267.57207 
+Q 261.648 273.55959 275.04 273.55959 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #06b6d4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 489.312 75.97143 
+L 650.016 75.97143 
+Q 663.408 75.97143 663.408 69.98391 
+L 663.408 52.02135 
+Q 663.408 46.03383 650.016 46.03383 
+L 489.312 46.03383 
+Q 475.92 46.03383 475.92 52.02135 
+L 475.92 69.98391 
+Q 475.92 75.97143 489.312 75.97143 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #10b981; stroke: #10b981; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 496.008 117.88407 
+L 643.32 117.88407 
+Q 656.712 117.88407 656.712 111.89655 
+L 656.712 93.93399 
+Q 656.712 87.94647 643.32 87.94647 
+L 496.008 87.94647 
+Q 482.616 87.94647 482.616 93.93399 
+L 482.616 111.89655 
+Q 482.616 117.88407 496.008 117.88407 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #10b981; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 496.008 156.80295 
+L 643.32 156.80295 
+Q 656.712 156.80295 656.712 150.81543 
+L 656.712 132.85287 
+Q 656.712 126.86535 643.32 126.86535 
+L 496.008 126.86535 
+Q 482.616 126.86535 482.616 132.85287 
+L 482.616 150.81543 
+Q 482.616 156.80295 496.008 156.80295 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #10b981; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 496.008 195.72183 
+L 643.32 195.72183 
+Q 656.712 195.72183 656.712 189.73431 
+L 656.712 171.77175 
+Q 656.712 165.78423 643.32 165.78423 
+L 496.008 165.78423 
+Q 482.616 165.78423 482.616 171.77175 
+L 482.616 189.73431 
+Q 482.616 195.72183 496.008 195.72183 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #10b981; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 496.008 234.64071 
+L 643.32 234.64071 
+Q 656.712 234.64071 656.712 228.65319 
+L 656.712 210.69063 
+Q 656.712 204.70311 643.32 204.70311 
+L 496.008 204.70311 
+Q 482.616 204.70311 482.616 210.69063 
+L 482.616 228.65319 
+Q 482.616 234.64071 496.008 234.64071 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #10b981; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 496.008 273.55959 
+L 643.32 273.55959 
+Q 656.712 273.55959 656.712 267.57207 
+L 656.712 249.60951 
+Q 656.712 243.62199 643.32 243.62199 
+L 496.008 243.62199 
+Q 482.616 243.62199 482.616 249.60951 
+L 482.616 267.57207 
+Q 482.616 273.55959 496.008 273.55959 
+z
+" clip-path="url(#pdfcc2e2893)" style="fill: #f1f5f9; stroke: #10b981; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="127.728" y="63.634759" transform="rotate(-0 127.728 63.634759)">Données sources</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="127.728" y="105.123278" transform="rotate(-0 127.728 105.123278)">Hypothèses (MAD)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="127.728" y="144.147827" transform="rotate(-0 127.728 144.147827)">40 activités</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="127.728" y="182.882014" transform="rotate(-0 127.728 182.882014)">25 risques</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="127.728" y="221.968985" transform="rotate(-0 127.728 221.968985)">8 fournisseurs</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="127.728" y="260.719774" transform="rotate(-0 127.728 260.719774)">15 parties prenantes</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 224.82 141.83415 
+Q 238.212 141.83415 248.808915 141.83415 
+" style="fill: none; stroke: #0b1220; stroke-width: 2.5; stroke-linecap: round"/>
+    <path d="M 244.808915 139.83415 
+L 248.808915 141.83415 
+L 244.808915 143.83415 
+z
+" style="fill: #0b1220; stroke: #0b1220; stroke-width: 2.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="348.696" y="63.529974" transform="rotate(-0 348.696 63.529974)">Moteur de calcul (Python)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="348.696" y="105.114977" transform="rotate(-0 348.696 105.114977)">CPM / PERT</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="348.696" y="144.033857" transform="rotate(-0 348.696 144.033857)">EVM</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="348.696" y="183.066707" transform="rotate(-0 348.696 183.066707)">Modèle financier</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="348.696" y="221.923829" transform="rotate(-0 348.696 221.923829)">Monte Carlo 10 000</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="348.696" y="260.719774" transform="rotate(-0 348.696 260.719774)">Optimisation (LP, CP-SAT)</text>
+   </g>
+   <g id="patch_21">
+    <path d="M 445.788 141.83415 
+Q 459.18 141.83415 469.776915 141.83415 
+" style="fill: none; stroke: #0b1220; stroke-width: 2.5; stroke-linecap: round"/>
+    <path d="M 465.776915 139.83415 
+L 469.776915 141.83415 
+L 465.776915 143.83415 
+z
+" style="fill: #0b1220; stroke: #0b1220; stroke-width: 2.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="569.664" y="63.651946" transform="rotate(-0 569.664 63.651946)">Livrables</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="569.664" y="105.212345" transform="rotate(-0 569.664 105.212345)">Excel PMIS (formules natives)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="569.664" y="144.046225" transform="rotate(-0 569.664 144.046225)">PowerPoint</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="569.664" y="182.921858" transform="rotate(-0 569.664 182.921858)">Rapport Word / PDF</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="569.664" y="221.840738" transform="rotate(-0 569.664 221.840738)">Application Dash</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="569.664" y="260.842709" transform="rotate(-0 569.664 260.842709)">Visualisations SVG/HTML</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="342" y="315.47223" transform="rotate(-0 342 315.47223)">Source unique de vérité : les mêmes hypothèses alimentent tous les livrables ; contrôles d'audit croisés Excel ↔ Python</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="342" y="16.08375" transform="rotate(-0 342 16.08375)">Architecture du système de pilotage (PMIS)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdfcc2e2893">
+   <rect x="7.2" y="22.08375" width="669.6" height="299.376"/>
+  </clipPath>
+ </defs>
+</svg>

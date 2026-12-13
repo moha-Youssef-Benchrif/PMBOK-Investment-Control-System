@@ -1,0 +1,41 @@
+﻿id;name;phase;cat;wbs;budget;dur;ES;EF;TF;FF;critical;preds;res;O;M;P;te;ES_act;EF_act;dur_act;pct;ev;ac;etc_fc
+A01;Lancement, charte & gouvernance;1-Études & Permis;ETU;1.1;358000,0;3,0;0,0;3,0;0,0;0,0;True;;R01:1,R10:0.5;2;3;4;3,0;0,0;3,0;3,0;1,0;358000,0;358000,0;0,0
+A02;Études géotechniques & topographie;1-Études & Permis;ETU;1.2;537000,0;4,0;3,0;7,0;9,0;3,0;False;A01;R02:2,R03:0.5;3;4;7;4,333333333333333;3,0;7,0;4,0;1,0;537000,0;553110,0;0,0
+A03;Avant-projet sommaire & détaillé (APS/APD);1-Études & Permis;ETU;1.3;1431000,000000001;7,0;3,0;10,0;0,0;0,0;True;A01;R02:3,R01:0.5;5;7;10;7,166666666666667;3,0;10,0;7,0;1,0;1431000,000000001;1488240,000000001;0,0
+A04;Études d'exécution structure & MEP (BET);1-Études & Permis;ETU;1.4;1432000,0;8,0;10,0;18,0;6,0;0,0;False;A02,A03;R02:3;6;8;12;8,333333333333334;10,0;18,0;8,0;1,0;1432000,0;1517920,0;0,0
+A05;Permis de construire (Rokhas) & autorisations;1-Études & Permis;ETU;1.5;358000,0;10,0;10,0;20,0;0,0;0,0;True;A03;R01:0.5;7;10;18;10,833333333333334;10,0;23,0;13,0;1,0;358000,0;358000,0;0,0
+A06;Étude d'impact environnemental (Loi 12-03);1-Études & Permis;ETU;1.6;429000,0;10,0;10,0;20,0;58,0;58,0;False;A03;R02:1,R10:0.5;6;10;16;10,333333333333334;10,0;20,0;10,0;1,0;429000,0;429000,0;0,0
+A07;Appel d'offres lot gros œuvre;1-Études & Permis;ETU;1.7;215000,0;8,0;10,0;18,0;2,0;2,0;False;A03;R01:0.5,R02:1;6;8;12;8,333333333333334;10,0;18,0;8,0;1,0;215000,0;215000,0;0,0
+A08;Appel d'offres charpente métallique;1-Études & Permis;ETU;1.8;143000,0;8,0;10,0;18,0;6,0;0,0;False;A03;R01:0.5,R02:1;6;8;12;8,333333333333334;10,0;18,0;8,0;1,0;143000,0;143000,0;0,0
+A09;Appel d'offres équipements & WMS;1-Études & Permis;ETU;1.9;179000,0;10,0;10,0;20,0;26,0;0,0;False;A03;R01:0.5,R09:1;8;10;16;10,666666666666666;10,0;20,0;10,0;1,0;179000,0;179000,0;0,0
+A10;Assurances (TRC, décennale) & plan HSE/PSH;1-Études & Permis;ETU;1.10;1074000,0;3,0;20,0;23,0;0,0;0,0;True;A05,A07;R10:1,R01:0.5;3;3;5;3,3333333333333335;23,0;26,0;3,0;1,0;1074000,0;1074000,0;0,0
+A11;Bouclage du financement bancaire;1-Études & Permis;ETU;1.11;429000,0;6,0;10,0;16,0;7,0;7,0;False;A03;R01:0.5;4;6;10;6,333333333333333;10,0;16,0;6,0;1,0;429000,0;429000,0;0,0
+B01;Installation de chantier & clôture;2-Terrassement & Fondations;GO;2.1;1257000,0;2,0;23,0;25,0;0,0;0,0;True;A10,A11;R03:1,R07:1;1;2;4;2,1666666666666665;26,0;28,0;2,0;1,0;1257000,0;1257000,0;0,0
+B02;Décapage & terrassements généraux;2-Terrassement & Fondations;GO;2.2;2199000,0;5,0;25,0;30,0;0,0;0,0;True;B01,A02;R04:1,R07:2,R03:1;4;5;8;5,333333333333333;28,0;33,0;5,0;1,0;2199000,0;2418900,0;0,0
+B03;Purges & amélioration de sol;2-Terrassement & Fondations;GO;2.3;1571000,0;3,0;30,0;33,0;0,0;0,0;True;B02;R04:1,R07:2;2;3;8;3,6666666666666665;33,0;37,0;4,0;1,0;1571000,0;1853780,0;0,0
+B04;Fondations (semelles, longrines);2-Terrassement & Fondations;GO;2.4;4398000,0;7,0;33,0;40,0;0,0;0,0;True;B03,A04;R04:2,R03:1;6;7;11;7,5;37,0;44,0;7,0;0,286;1257828,0;1371032,52;3297180,6
+B05;Réseaux enterrés & VRD primaires;2-Terrassement & Fondations;GO;2.5;2513000,0;6,0;30,0;36,0;12,0;4,0;False;B02;R04:1,R07:1;4;6;9;6,166666666666667;33,0;39,0;6,0;1,0;2513000,0;2663780,0;0,0
+C01;Fabrication de la charpente métallique (atelier);3-Structure & Enveloppe;GO;3.1;7538000,0;14,0;18,0;32,0;6,0;0,0;False;A08,A04;R05:0.5,R03:0.5;10;14;19;14,166666666666666;18,0;33,0;15,0;1,0;7538000,0;8442560,0;0,0
+C02;Livraison & stockage charpente sur site;3-Structure & Enveloppe;GO;3.2;503000,0;2,0;32,0;34,0;6,0;6,0;False;C01;R07:1,R03:0.5;1;2;5;2,3333333333333335;33,0;35,0;2,0;1,0;503000,0;503000,0;0,0
+C03;Dallage industriel (planéité FM2);3-Structure & Enveloppe;GO;3.3;5026000,0;8,0;40,0;48,0;8,0;8,0;False;B04,B05;R04:2,R03:1;6;8;12;8,333333333333334;44,0;52,0;8,0;0,0;0,0;0,0;5176780,0
+C04;Montage de la charpente métallique;3-Structure & Enveloppe;GO;3.4;2199000,0;9,0;40,0;49,0;0,0;0,0;True;C02,B04;R05:2,R07:2,R03:1,R10:0.5;8;9;13;9,5;44,0;53,0;9,0;0,0;0,0;0,0;2330940,0
+C05;Couverture, bardage & étanchéité;3-Structure & Enveloppe;GO;3.5;3770000,0;7,0;49,0;56,0;0,0;0,0;True;C04;R05:2,R03:0.5;6;7;11;7,5;53,0;60,0;7,0;0,0;0,0;0,0;3920800,0
+C06;Façades, quais & portes sectionnelles;3-Structure & Enveloppe;GO;3.6;2513000,0;6,0;49,0;55,0;7,0;0,0;False;C04;R05:1,R04:1;4;6;9;6,166666666666667;53,0;59,0;6,0;0,0;0,0;0,0;2513000,0
+D01;Réseau sprinklers & incendie;4-Second œuvre & Fluides;SO;4.1;3235000,0;8,0;56,0;64,0;3,0;0,0;False;C05;R06:1.5,R03:0.5;6;8;12;8,333333333333334;60,0;68,0;8,0;0,0;0,0;0,0;3235000,0
+D02;Électricité HT/BT & éclairage;4-Second œuvre & Fluides;SO;4.2;3640000,0;7,0;56,0;63,0;4,0;0,0;False;C05;R06:1.5,R03:0.5;5;7;10;7,166666666666667;60,0;67,0;7,0;0,0;0,0;0,0;3640000,0
+D03;CVC, ventilation & désenfumage;4-Second œuvre & Fluides;SO;4.3;2022000,0;6,0;56,0;62,0;5,0;2,0;False;C05;R06:1,R03:0.5;4;6;9;6,166666666666667;60,0;66,0;6,0;0,0;0,0;0,0;2022000,0
+D04;Plomberie, bureaux & locaux sociaux;4-Second œuvre & Fluides;SO;4.4;2022000,0;6,0;55,0;61,0;10,0;10,0;False;C06;R06:1,R04:1;4;6;9;6,166666666666667;59,0;65,0;6,0;0,0;0,0;0,0;2022000,0
+D05;Revêtements, marquage & finitions;4-Second œuvre & Fluides;SO;4.5;1617000,0;6,0;56,0;62,0;0,0;0,0;True;C03,C05;R04:1,R06:0.5;4;6;9;6,166666666666667;60,0;66,0;6,0;0,0;0,0;0,0;1617000,0
+D06;VRD finales, voirie & parking;4-Second œuvre & Fluides;GO;4.6;2513000,0;6,0;55,0;61,0;10,0;10,0;False;B05,C06;R04:1,R07:1;4;6;9;6,166666666666667;59,0;65,0;6,0;0,0;0,0;0,0;2513000,0
+D07;Courants faibles & sûreté (CCTV, accès);4-Second œuvre & Fluides;SO;4.7;1456000,0;3,0;63,0;66,0;5,0;5,0;False;D02;R06:1;3;3;5;3,3333333333333335;67,0;70,0;3,0;0,0;0,0;0,0;1456000,0
+E01;Fabrication & livraison des rayonnages;5-Équipements & WMS;EQP;5.1;5895000,0;12,0;20,0;32,0;26,0;24,0;False;A09;R08:0.5;10;12;18;12,666666666666666;20,0;32,0;12,0;1,0;5895000,0;5895000,0;0,0
+E02;Installation des rayonnages;5-Équipements & WMS;EQP;5.2;1474000,0;6,0;56,0;62,0;4,0;4,0;False;E01,C05,C03;R08:2,R03:0.5;4;6;9;6,166666666666667;60,0;66,0;6,0;0,0;0,0;0,0;1474000,0
+E03;Convoyeurs & automatisation (tri, navettes);5-Équipements & WMS;EQP;5.3;7072000,000000004;8,0;56,0;64,0;2,0;2,0;False;E01,C03,C05;R08:1.5,R06:0.5;6;8;12;8,333333333333334;60,0;68,0;8,0;0,0;0,0;0,0;7354880,000000004
+E04;Déploiement WMS & interfaces ERP;5-Équipements & WMS;EQP;5.4;3537000,0;12,0;20,0;32,0;34,0;34,0;False;A09;R09:2,R01:0.3;9;12;18;12,5;20,0;32,0;12,0;1,0;3537000,0;3537000,0;0,0
+E05;Matériel de manutention & niveleurs de quai;5-Équipements & WMS;EQP;5.5;2063000,0;4,0;62,0;66,0;0,0;0,0;True;C06,D05;R08:1;3;4;7;4,333333333333333;66,0;70,0;4,0;0,0;0,0;0,0;2063000,0
+E06;Infrastructure IT, réseau, terminaux RF;5-Équipements & WMS;EQP;5.6;1474000,0;5,0;56,0;61,0;5,0;5,0;False;C05;R09:1.5;4;5;8;5,333333333333333;60,0;65,0;5,0;0,0;0,0;0,0;1474000,0
+F01;Essais & mise en service des fluides;6-Tests & Réception;SO;6.1;404000,0;4,0;64,0;68,0;3,0;3,0;False;D01,D02,D03;R06:1,R10:0.5;3;4;6;4,166666666666667;68,0;72,0;4,0;0,0;0,0;0,0;404000,0
+F02;Tests FAT/SAT équipements & WMS;6-Tests & Réception;EQP;6.2;472000,0;5,0;66,0;71,0;0,0;0,0;True;E02,E03,E04,E05,E06;R09:1.5,R08:1,R10:0.5;4;5;8;5,333333333333333;70,0;75,0;5,0;0,0;0,0;0,0;472000,0
+F03;OPR & levée des réserves;6-Tests & Réception;SO;6.3;404000,0;4,0;71,0;75,0;0,0;0,0;True;F01,F02,D06,D04,D07;R03:1,R10:1;3;4;7;4,333333333333333;75,0;79,0;4,0;0,0;0,0;0,0;404000,0
+F04;Formation & transfert à l'exploitation;6-Tests & Réception;EQP;6.4;413000,0;3,0;71,0;74,0;1,0;1,0;False;F02;R09:1,R01:0.5;2;3;5;3,1666666666666665;75,0;78,0;3,0;0,0;0,0;0,0;413000,0
+F05;DOE, certificat de conformité & clôture;6-Tests & Réception;ETU;6.5;215000,0;3,0;75,0;78,0;0,0;0,0;True;F03,F04;R01:1,R10:0.5;2;3;5;3,1666666666666665;79,0;82,0;3,0;0,0;0,0;0,0;215000,0

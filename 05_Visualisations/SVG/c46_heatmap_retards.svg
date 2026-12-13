@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="678.384755pt" height="290.052379pt" viewBox="0 0 678.384755 290.052379" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T00:27:47.120679</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 290.052379 
+L 678.384755 290.052379 
+L 678.384755 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 110.66 277.10775 
+L 601.7 277.10775 
+L 601.7 22.08375 
+L 110.66 22.08375 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pdeb3ca1a83)">
+    <image xlink:href="data:image/png;base64,
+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" id="image11cb6cb2fe" transform="scale(1 -1) translate(0 -254.88)" x="110.88" y="-22.212379" width="491.04" height="254.88"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mc43bb17e66" d="M 0 0 
+L -3.5 0 
+" style="stroke: #64748b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc43bb17e66" x="110.66" y="43.33575" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="103.66" y="47.032625" transform="rotate(-0 103.66 47.032625)">Études &amp; Permis</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mc43bb17e66" x="110.66" y="85.83975" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="103.66" y="88.801" transform="rotate(-0 103.66 88.801)">Terrassement &amp; Fondations</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mc43bb17e66" x="110.66" y="128.34375" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="103.66" y="131.305" transform="rotate(-0 103.66 131.305)">Structure &amp; Enveloppe</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mc43bb17e66" x="110.66" y="170.84775" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="103.66" y="173.809" transform="rotate(-0 103.66 173.809)">Second œuvre &amp; Fluides</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mc43bb17e66" x="110.66" y="213.35175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="103.66" y="217.048625" transform="rotate(-0 103.66 217.048625)">Équipements &amp; WMS</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mc43bb17e66" x="110.66" y="255.85575" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="103.66" y="258.875125" transform="rotate(-0 103.66 258.875125)">Tests &amp; Réception</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 110.66 277.10775 
+L 110.66 22.08375 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 110.66 277.10775 
+L 601.7 277.10775 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(125.519844 41.54095)">A01</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(129.368047 48.494808)">0</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(166.439844 41.54095)">A02</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(170.288047 48.494808)">0</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(207.359844 41.54095)">A03</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(211.208047 48.494808)">0</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(248.279844 41.54095)">A04</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(252.128047 48.494808)">0</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(289.199844 41.54095)">A05</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(293.048047 48.494808)">0</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(330.119844 41.54095)">A06</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(333.968047 48.494808)">0</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(371.039844 41.54095)">A07</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(374.888047 48.494808)">0</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(411.959844 41.54095)">A08</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(415.808047 48.494808)">0</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(452.879844 41.54095)">A09</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(456.728047 48.494808)">0</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(493.799844 41.54095)">A10</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(497.648047 48.494808)">3</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(534.719844 41.54095)">A11</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(538.568047 48.494808)">0</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(125.75293 84.04495)">B01</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(129.368047 90.998808)">3</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(166.67293 84.04495)">B02</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(170.288047 90.998808)">3</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(207.59293 84.04495)">B03</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(211.208047 90.998808)">3</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(248.51293 84.04495)">B04</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(252.128047 90.998808)">4</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(289.43293 84.04495)">B05</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(293.048047 90.998808)">3</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(125.603633 126.54895)">C01</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(129.368047 133.502808)">0</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(166.523633 126.54895)">C02</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(170.288047 133.502808)">1</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(207.443633 126.54895)">C03</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(211.208047 133.502808)">4</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(248.363633 126.54895)">C04</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(252.128047 133.502808)">4</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(289.283633 126.54895)">C05</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(293.048047 133.502808)">4</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(330.203633 126.54895)">C06</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(333.968047 133.502808)">4</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(125.337031 169.05295)">D01</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(129.368047 176.006808)">4</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(166.257031 169.05295)">D02</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(170.288047 176.006808)">4</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(207.177031 169.05295)">D03</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(211.208047 176.006808)">4</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(248.097031 169.05295)">D04</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(252.128047 176.006808)">4</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(289.017031 169.05295)">D05</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(293.048047 176.006808)">4</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(329.937031 169.05295)">D06</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(333.968047 176.006808)">4</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(370.857031 169.05295)">D07</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(374.888047 176.006808)">4</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(125.971797 211.55695)">E01</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(129.368047 218.510808)">0</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(166.891797 211.55695)">E02</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(170.288047 218.510808)">4</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(207.811797 211.55695)">E03</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(211.208047 218.510808)">4</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(248.731797 211.55695)">E04</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(252.128047 218.510808)">0</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(289.651797 211.55695)">E05</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(293.048047 218.510808)">4</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(330.571797 211.55695)">E06</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(333.968047 218.510808)">4</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(126.02918 254.06095)">F01</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(129.368047 261.014808)">4</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(166.94918 254.06095)">F02</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(170.288047 261.014808)">4</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(207.86918 254.06095)">F03</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(211.208047 261.014808)">4</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(248.78918 254.06095)">F04</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(252.128047 261.014808)">4</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(289.70918 254.06095)">F05</text>
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(293.048047 261.014808)">4</text>
+   </g>
+   <g id="text_47">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="356.18" y="16.08375" transform="rotate(-0 356.18 16.08375)">Heatmap des retards : glissement de la date de début par activité (semaines)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 632.39 277.10775 
+L 645.1412 277.10775 
+L 645.1412 22.08375 
+L 632.39 22.08375 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_7">
+     <g id="line2d_7">
+      <defs>
+       <path id="m06b5d62630" d="M 0 0 
+L 3.5 0 
+" style="stroke: #64748b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m06b5d62630" x="645.1412" y="277.10775" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_48">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="652.1412" y="280.747887" transform="rotate(-0 652.1412 280.747887)">0</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m06b5d62630" x="645.1412" y="234.60375" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_49">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="652.1412" y="238.243887" transform="rotate(-0 652.1412 238.243887)">1</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m06b5d62630" x="645.1412" y="192.09975" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_50">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="652.1412" y="195.739887" transform="rotate(-0 652.1412 195.739887)">2</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m06b5d62630" x="645.1412" y="149.59575" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_51">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="652.1412" y="153.235887" transform="rotate(-0 652.1412 153.235887)">3</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m06b5d62630" x="645.1412" y="107.09175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_52">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="652.1412" y="110.731887" transform="rotate(-0 652.1412 110.731887)">4</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m06b5d62630" x="645.1412" y="64.58775" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_53">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="652.1412" y="68.227887" transform="rotate(-0 652.1412 68.227887)">5</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m06b5d62630" x="645.1412" y="22.08375" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_54">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="652.1412" y="25.723887" transform="rotate(-0 652.1412 25.723887)">6</text>
+     </g>
+    </g>
+    <g id="text_55">
+     <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="669.080263" y="149.59575" transform="rotate(-90 669.080263 149.59575)">Glissement du début (semaines)</text>
+    </g>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAABIAAAFiCAYAAAD7m4giAAAB70lEQVR4nO2ZMW7FMAxDKUH3v2uHDl3MArlAOxAfNKMc4CGiSUlO6uv7hxA8A0g4aAkFzxsdEYhupZVI7NFpBDeNoNOIIhBPqkZlePwn1EctoUBoyAnWqNx81BIKhHNthMd/Ujskgp3NWI3glv5x1IgaUOXuR9gOeeE1C6r0l5uPOrlD0k8jqkAntbQK1oib/jfv2bTrkHDTCMHph9lcmwrWCH7OPqE+ascl4uT6iCIQN/33TZEK7pA0C+0YagSz/WgM//jRTKOWUOA4+8dwijD3+CkqjbJWS7/0HxWIIhBifYTg9NPMRy2hQJp+mInduT7q3NLGcM9mbPqhKo1uPmoJBY6zf4J9hC3tzTskg9PPjcgfz+6Q7x6QDI4IckujWWkTHBGsjz52F2kJBRuR/zw7+29stS2hwPH70exd5MoBydyIILc0mpU2yemHmdid66OWUPC8UalA8HqjllCwGn3WRxT5qHWlnQrNWmswkJZWdqVBBSovUEsoWI3u9FFLKHh6tlljGz+NINPoILY0mvmoNRisRlf6qCUUKBsbV6Mrj79UIMRqdMzSPztFbuyQ0H2JKAmoczVqCQWOoZ3V6N0aHcSWRrOstQaDXY+v9FFLKHBs/rMa3dkhERuRY/ajbgw1opmPWoOBYWObXI1+AfYma0fvE1g5AAAAAElFTkSuQmCC" id="imageaa044cd1af" transform="scale(1 -1) translate(0 -254.88)" x="632.16" y="-21.6" width="12.96" height="254.88"/>
+   <g id="LineCollection_1"/>
+   <g id="patch_6">
+    <path d="M 632.39 277.10775 
+L 638.7656 277.10775 
+L 645.1412 277.10775 
+L 645.1412 22.08375 
+L 638.7656 22.08375 
+L 632.39 22.08375 
+L 632.39 277.10775 
+z
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdeb3ca1a83">
+   <rect x="110.66" y="22.08375" width="491.04" height="255.024"/>
+  </clipPath>
+ </defs>
+</svg>

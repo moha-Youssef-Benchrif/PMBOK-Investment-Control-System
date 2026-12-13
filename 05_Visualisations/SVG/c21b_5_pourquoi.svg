@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="628.2pt" height="251.184375pt" viewBox="0 0 628.2 251.184375" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T00:27:38.793022</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 251.184375 
+L 628.2 251.184375 
+L 628.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 31.752 177.456375 
+L 117.684 177.456375 
+Q 129.96 177.456375 129.96 173.021175 
+L 129.96 93.187575 
+Q 129.96 88.752375 117.684 88.752375 
+L 31.752 88.752375 
+Q 19.476 88.752375 19.476 93.187575 
+L 19.476 173.021175 
+Q 19.476 177.456375 31.752 177.456375 
+z
+" clip-path="url(#pc741b1b623)" style="fill: #ef4444; stroke: #ef4444; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 152.6706 177.456375 
+L 238.6026 177.456375 
+Q 250.8786 177.456375 250.8786 173.021175 
+L 250.8786 93.187575 
+Q 250.8786 88.752375 238.6026 88.752375 
+L 152.6706 88.752375 
+Q 140.3946 88.752375 140.3946 93.187575 
+L 140.3946 173.021175 
+Q 140.3946 177.456375 152.6706 177.456375 
+z
+" clip-path="url(#pc741b1b623)" style="fill: #f59e0b; stroke: #f59e0b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 273.5892 177.456375 
+L 359.5212 177.456375 
+Q 371.7972 177.456375 371.7972 173.021175 
+L 371.7972 93.187575 
+Q 371.7972 88.752375 359.5212 88.752375 
+L 273.5892 88.752375 
+Q 261.3132 88.752375 261.3132 93.187575 
+L 261.3132 173.021175 
+Q 261.3132 177.456375 273.5892 177.456375 
+z
+" clip-path="url(#pc741b1b623)" style="fill: #eab308; stroke: #eab308; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 394.5078 177.456375 
+L 480.4398 177.456375 
+Q 492.7158 177.456375 492.7158 173.021175 
+L 492.7158 93.187575 
+Q 492.7158 88.752375 480.4398 88.752375 
+L 394.5078 88.752375 
+Q 382.2318 88.752375 382.2318 93.187575 
+L 382.2318 173.021175 
+Q 382.2318 177.456375 394.5078 177.456375 
+z
+" clip-path="url(#pc741b1b623)" style="fill: #06b6d4; stroke: #06b6d4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 515.4264 177.456375 
+L 601.3584 177.456375 
+Q 613.6344 177.456375 613.6344 173.021175 
+L 613.6344 93.187575 
+Q 613.6344 88.752375 601.3584 88.752375 
+L 515.4264 88.752375 
+Q 503.1504 88.752375 503.1504 93.187575 
+L 503.1504 173.021175 
+Q 503.1504 177.456375 515.4264 177.456375 
+z
+" clip-path="url(#pc741b1b623)" style="fill: #10b981; stroke: #10b981; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(43.986359 123.401172)">Pourquoi le lot n°18</text>
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(46.754094 131.214512)">est-il à 31,5 MPa ?</text>
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(44.564953 138.703281)">→ Rapport E/C trop</text>
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(66.702453 146.516621)">élevé</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 129.96 133.104375 
+Q 135.1773 133.104375 139.052959 133.104375 
+" style="fill: none; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 135.052959 131.104375 
+L 139.052959 133.104375 
+L 135.052959 135.104375 
+z
+" style="fill: #0b1220; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(167.886522 123.23834)">Pourquoi E/C trop</text>
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(185.093397 131.05168)">élevé ?</text>
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(164.979881 138.626445)">→ Eau d'apport non</text>
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(182.966053 146.439785)">corrigée</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 250.8786 133.104375 
+Q 256.0959 133.104375 259.971559 133.104375 
+" style="fill: none; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 255.971559 131.104375 
+L 259.971559 133.104375 
+L 255.971559 135.104375 
+z
+" style="fill: #0b1220; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(281.935825 123.414844)">Pourquoi non corrigée</text>
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(314.986216 131.077656)">?</text>
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(291.987388 138.754141)">→ Humidité des</text>
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(281.116606 146.430625)">granulats non mesurée</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 371.7972 133.104375 
+Q 377.0145 133.104375 380.890159 133.104375 
+" style="fill: none; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 376.890159 131.104375 
+L 380.890159 133.104375 
+L 376.890159 135.104375 
+z
+" style="fill: #0b1220; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(399.808331 127.247275)">Pourquoi non mesurée ?</text>
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(404.534425 134.958896)">→ Pas de sonde ni de</text>
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(421.612237 142.635381)">procédure</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 492.7158 133.104375 
+Q 497.9331 133.104375 501.808759 133.104375 
+" style="fill: none; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 497.808759 131.104375 
+L 501.808759 133.104375 
+L 497.808759 135.104375 
+z
+" style="fill: #0b1220; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(533.240525 123.238887)">Pourquoi pas de</text>
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(540.003181 131.052227)">procédure ?</text>
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(531.351072 138.865566)">→ Plan qualité du</text>
+    <text style="font-size: 7px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(523.605134 146.678906)">fournisseur non audité</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="314.1" y="217.373175" transform="rotate(-0 314.1 217.373175)">Cause racine : absence de contrôle d'humidité des granulats → action : sonde + procédure + audit du fournisseur de béton</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="314.1" y="16.224375" transform="rotate(-0 314.1 16.224375)">Méthode des 5 pourquoi – lot de béton non conforme</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc741b1b623">
+   <rect x="7.2" y="22.224375" width="613.8" height="221.76"/>
+  </clipPath>
+ </defs>
+</svg>

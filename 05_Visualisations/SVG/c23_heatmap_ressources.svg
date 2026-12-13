@@ -1,0 +1,743 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720.774713pt" height="332.079562pt" viewBox="0 0 720.774713 332.079562" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T00:27:39.486559</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 332.079562 
+L 720.774713 332.079562 
+L 720.774713 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 143.57875 310.37175 
+L 634.61875 310.37175 
+L 634.61875 22.08375 
+L 143.57875 22.08375 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p7288ac5d8b)">
+    <image xlink:href="data:image/png;base64,
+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" id="image086aa74543" transform="scale(1 -1) translate(0 -288.72)" x="143.28" y="-21.759562" width="491.04" height="288.72"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m38dc6d78da" d="M 0 0 
+L 0 3.5 
+" style="stroke: #64748b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m38dc6d78da" x="157.21875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="157.21875" y="323.195969" transform="rotate(-0 157.21875 323.195969)">M1</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="184.49875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="184.49875" y="323.195969" transform="rotate(-0 184.49875 323.195969)">M2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="211.77875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="211.77875" y="323.195969" transform="rotate(-0 211.77875 323.195969)">M3</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="239.05875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="239.05875" y="323.195969" transform="rotate(-0 239.05875 323.195969)">M4</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="266.33875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="266.33875" y="323.195969" transform="rotate(-0 266.33875 323.195969)">M5</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="293.61875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="293.61875" y="323.195969" transform="rotate(-0 293.61875 323.195969)">M6</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="320.89875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="320.89875" y="323.195969" transform="rotate(-0 320.89875 323.195969)">M7</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="348.17875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="348.17875" y="323.195969" transform="rotate(-0 348.17875 323.195969)">M8</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="375.45875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="375.45875" y="323.195969" transform="rotate(-0 375.45875 323.195969)">M9</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="402.73875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="402.73875" y="323.195969" transform="rotate(-0 402.73875 323.195969)">M10</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="430.01875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="430.01875" y="323.195969" transform="rotate(-0 430.01875 323.195969)">M11</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="457.29875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="457.29875" y="323.195969" transform="rotate(-0 457.29875 323.195969)">M12</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="484.57875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="484.57875" y="323.195969" transform="rotate(-0 484.57875 323.195969)">M13</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="511.85875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="511.85875" y="323.195969" transform="rotate(-0 511.85875 323.195969)">M14</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="539.13875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="539.13875" y="323.195969" transform="rotate(-0 539.13875 323.195969)">M15</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="566.41875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="566.41875" y="323.195969" transform="rotate(-0 566.41875 323.195969)">M16</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="593.69875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="593.69875" y="323.195969" transform="rotate(-0 593.69875 323.195969)">M17</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m38dc6d78da" x="620.97875" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #64748b" x="620.97875" y="323.195969" transform="rotate(-0 620.97875 323.195969)">M18</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_19">
+      <defs>
+       <path id="m3867a4741a" d="M 0 0 
+L -3.5 0 
+" style="stroke: #64748b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3867a4741a" x="143.57875" y="36.49815" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="136.57875" y="39.5019" transform="rotate(-0 136.57875 39.5019)">R01 Chef de projet &amp; PMO</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m3867a4741a" x="143.57875" y="65.32695" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="136.57875" y="68.346325" transform="rotate(-0 136.57875 68.346325)">R02 Bureau d'études (ingénieurs)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m3867a4741a" x="143.57875" y="94.15575" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="136.57875" y="97.175125" transform="rotate(-0 136.57875 97.175125)">R03 Conducteurs de travaux / ingén</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m3867a4741a" x="143.57875" y="122.98455" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="136.57875" y="126.681425" transform="rotate(-0 136.57875 126.681425)">R04 Équipes génie civil (8 pers.)</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m3867a4741a" x="143.57875" y="151.81335" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="136.57875" y="155.510225" transform="rotate(-0 136.57875 155.510225)">R05 Équipes charpente &amp; couverture</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m3867a4741a" x="143.57875" y="180.64215" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="136.57875" y="184.339025" transform="rotate(-0 136.57875 184.339025)">R06 Équipes MEP (5 pers.)</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m3867a4741a" x="143.57875" y="209.47095" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="136.57875" y="212.4322" transform="rotate(-0 136.57875 212.4322)">R07 Engins lourds (pelle, grue, co</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m3867a4741a" x="143.57875" y="238.29975" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="136.57875" y="241.261" transform="rotate(-0 136.57875 241.261)">R08 Installateurs racking &amp; automa</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m3867a4741a" x="143.57875" y="267.12855" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="136.57875" y="270.0898" transform="rotate(-0 136.57875 270.0898)">R09 Consultants IT / WMS</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m3867a4741a" x="143.57875" y="295.95735" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: end; fill: #64748b" x="136.57875" y="298.976725" transform="rotate(-0 136.57875 298.976725)">R10 HSE, qualité &amp; sécurité</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 143.57875 310.37175 
+L 143.57875 22.08375 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 143.57875 310.37175 
+L 634.61875 310.37175 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="157.21875" y="38.180279" transform="rotate(-0 157.21875 38.180279)">33</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="184.49875" y="38.180279" transform="rotate(-0 184.49875 38.180279)">17</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="211.77875" y="38.180279" transform="rotate(-0 211.77875 38.180279)">83</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="239.05875" y="38.180279" transform="rotate(-0 239.05875 38.180279)">83</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="266.33875" y="38.180279" transform="rotate(-0 266.33875 38.180279)">67</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="293.61875" y="38.180279" transform="rotate(-0 293.61875 38.180279)">27</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="320.89875" y="38.180279" transform="rotate(-0 320.89875 38.180279)">10</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="348.17875" y="38.180279" transform="rotate(-0 348.17875 38.180279)">10</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="593.69875" y="38.180279" transform="rotate(-0 593.69875 38.180279)">17</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="620.97875" y="38.180279" transform="rotate(-0 620.97875 38.180279)">33</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="157.21875" y="67.009079" transform="rotate(-0 157.21875 67.009079)">83</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="184.49875" y="67.009079" transform="rotate(-0 184.49875 67.009079)">83</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="211.77875" y="67.009079" transform="rotate(-0 211.77875 67.009079)">100</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="239.05875" y="67.009079" transform="rotate(-0 239.05875 67.009079)">100</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="266.33875" y="67.009079" transform="rotate(-0 266.33875 67.009079)">100</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="157.21875" y="95.837879" transform="rotate(-0 157.21875 95.837879)">10</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="184.49875" y="95.837879" transform="rotate(-0 184.49875 95.837879)">10</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="266.33875" y="95.837879" transform="rotate(-0 266.33875 95.837879)">10</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="293.61875" y="95.837879" transform="rotate(-0 293.61875 95.837879)">30</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="320.89875" y="95.837879" transform="rotate(-0 320.89875 95.837879)">30</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="348.17875" y="95.837879" transform="rotate(-0 348.17875 95.837879)">30</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="375.45875" y="95.837879" transform="rotate(-0 375.45875 95.837879)">20</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="402.73875" y="95.837879" transform="rotate(-0 402.73875 95.837879)">40</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="430.01875" y="95.837879" transform="rotate(-0 430.01875 95.837879)">40</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="457.29875" y="95.837879" transform="rotate(-0 457.29875 95.837879)">20</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="484.57875" y="95.837879" transform="rotate(-0 484.57875 95.837879)">10</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="511.85875" y="95.837879" transform="rotate(-0 511.85875 95.837879)">40</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="539.13875" y="95.837879" transform="rotate(-0 539.13875 95.837879)">40</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="593.69875" y="95.837879" transform="rotate(-0 593.69875 95.837879)">20</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="620.97875" y="95.837879" transform="rotate(-0 620.97875 95.837879)">20</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="293.61875" y="124.666679" transform="rotate(-0 293.61875 124.666679)">25</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="320.89875" y="124.666679" transform="rotate(-0 320.89875 124.666679)">25</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="348.17875" y="124.666679" transform="rotate(-0 348.17875 124.666679)">75</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="375.45875" y="124.666679" transform="rotate(-0 375.45875 124.666679)">75</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="402.73875" y="124.666679" transform="rotate(-0 402.73875 124.666679)">50</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="430.01875" y="124.666679" transform="rotate(-0 430.01875 124.666679)">50</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="457.29875" y="124.666679" transform="rotate(-0 457.29875 124.666679)">25</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="484.57875" y="124.666679" transform="rotate(-0 484.57875 124.666679)">50</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="511.85875" y="124.666679" transform="rotate(-0 511.85875 124.666679)">75</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="539.13875" y="124.666679" transform="rotate(-0 539.13875 124.666679)">25</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="266.33875" y="153.495479" transform="rotate(-0 266.33875 153.495479)">17</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="293.61875" y="153.495479" transform="rotate(-0 293.61875 153.495479)">17</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="320.89875" y="153.495479" transform="rotate(-0 320.89875 153.495479)">17</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="348.17875" y="153.495479" transform="rotate(-0 348.17875 153.495479)">17</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="402.73875" y="153.495479" transform="rotate(-0 402.73875 153.495479)">67</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="430.01875" y="153.495479" transform="rotate(-0 430.01875 153.495479)">67</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="457.29875" y="153.495479" transform="rotate(-0 457.29875 153.495479)">100</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="484.57875" y="153.495479" transform="rotate(-0 484.57875 153.495479)">100</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="484.57875" y="182.324279" transform="rotate(-0 484.57875 182.324279)">25</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="511.85875" y="182.324279" transform="rotate(-0 511.85875 182.324279)">150</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="539.13875" y="182.324279" transform="rotate(-0 539.13875 182.324279)">125</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="566.41875" y="182.324279" transform="rotate(-0 566.41875 182.324279)">50</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="293.61875" y="211.153079" transform="rotate(-0 293.61875 211.153079)">50</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="320.89875" y="211.153079" transform="rotate(-0 320.89875 211.153079)">50</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="348.17875" y="211.153079" transform="rotate(-0 348.17875 211.153079)">100</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="375.45875" y="211.153079" transform="rotate(-0 375.45875 211.153079)">25</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="402.73875" y="211.153079" transform="rotate(-0 402.73875 211.153079)">50</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="430.01875" y="211.153079" transform="rotate(-0 430.01875 211.153079)">50</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="457.29875" y="211.153079" transform="rotate(-0 457.29875 211.153079)">50</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="484.57875" y="211.153079" transform="rotate(-0 484.57875 211.153079)">25</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="511.85875" y="211.153079" transform="rotate(-0 511.85875 211.153079)">25</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="266.33875" y="239.981879" transform="rotate(-0 266.33875 239.981879)">17</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="293.61875" y="239.981879" transform="rotate(-0 293.61875 239.981879)">17</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="320.89875" y="239.981879" transform="rotate(-0 320.89875 239.981879)">17</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="348.17875" y="239.981879" transform="rotate(-0 348.17875 239.981879)">17</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="511.85875" y="239.981879" transform="rotate(-0 511.85875 239.981879)">117</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="539.13875" y="239.981879" transform="rotate(-0 539.13875 239.981879)">117</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="566.41875" y="239.981879" transform="rotate(-0 566.41875 239.981879)">33</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="593.69875" y="239.981879" transform="rotate(-0 593.69875 239.981879)">33</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="211.77875" y="268.810679" transform="rotate(-0 211.77875 268.810679)">25</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="239.05875" y="268.810679" transform="rotate(-0 239.05875 268.810679)">25</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="266.33875" y="268.810679" transform="rotate(-0 266.33875 268.810679)">50</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="293.61875" y="268.810679" transform="rotate(-0 293.61875 268.810679)">50</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="320.89875" y="268.810679" transform="rotate(-0 320.89875 268.810679)">50</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="348.17875" y="268.810679" transform="rotate(-0 348.17875 268.810679)">50</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="511.85875" y="268.810679" transform="rotate(-0 511.85875 268.810679)">38</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="566.41875" y="268.810679" transform="rotate(-0 566.41875 268.810679)">38</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="593.69875" y="268.810679" transform="rotate(-0 593.69875 268.810679)">38</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="157.21875" y="297.639479" transform="rotate(-0 157.21875 297.639479)">25</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="211.77875" y="297.639479" transform="rotate(-0 211.77875 297.639479)">25</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="239.05875" y="297.639479" transform="rotate(-0 239.05875 297.639479)">25</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="266.33875" y="297.639479" transform="rotate(-0 266.33875 297.639479)">50</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="293.61875" y="297.639479" transform="rotate(-0 293.61875 297.639479)">50</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="402.73875" y="297.639479" transform="rotate(-0 402.73875 297.639479)">25</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="430.01875" y="297.639479" transform="rotate(-0 430.01875 297.639479)">25</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="457.29875" y="297.639479" transform="rotate(-0 457.29875 297.639479)">25</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="539.13875" y="297.639479" transform="rotate(-0 539.13875 297.639479)">25</text>
+   </g>
+   <g id="text_116">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="566.41875" y="297.639479" transform="rotate(-0 566.41875 297.639479)">50</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="593.69875" y="297.639479" transform="rotate(-0 593.69875 297.639479)">50</text>
+   </g>
+   <g id="text_118">
+    <text style="font-size: 6.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="620.97875" y="297.639479" transform="rotate(-0 620.97875 297.639479)">50</text>
+   </g>
+   <g id="text_119">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="389.09875" y="16.08375" transform="rotate(-0 389.09875 16.08375)">Resource Allocation Heatmap – pic de charge mensuel / capacité (%, &gt; 100 % = surcharge)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 665.30875 310.37175 
+L 679.72315 310.37175 
+L 679.72315 22.08375 
+L 665.30875 22.08375 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_11">
+     <g id="line2d_29">
+      <defs>
+       <path id="m08d3662999" d="M 0 0 
+L 3.5 0 
+" style="stroke: #64748b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m08d3662999" x="679.72315" y="310.37175" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_120">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="686.72315" y="314.011887" transform="rotate(-0 686.72315 314.011887)">0.0</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m08d3662999" x="679.72315" y="271.93335" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_121">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="686.72315" y="275.573487" transform="rotate(-0 686.72315 275.573487)">0.2</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#m08d3662999" x="679.72315" y="233.49495" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_122">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="686.72315" y="237.135087" transform="rotate(-0 686.72315 237.135087)">0.4</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#m08d3662999" x="679.72315" y="195.05655" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_123">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="686.72315" y="198.696687" transform="rotate(-0 686.72315 198.696687)">0.6</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#m08d3662999" x="679.72315" y="156.61815" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_124">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="686.72315" y="160.258287" transform="rotate(-0 686.72315 160.258287)">0.8</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#m08d3662999" x="679.72315" y="118.17975" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_125">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="686.72315" y="121.819887" transform="rotate(-0 686.72315 121.819887)">1.0</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#m08d3662999" x="679.72315" y="79.74135" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_126">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="686.72315" y="83.381487" transform="rotate(-0 686.72315 83.381487)">1.2</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#m08d3662999" x="679.72315" y="41.30295" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_127">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #64748b" x="686.72315" y="44.943087" transform="rotate(-0 686.72315 44.943087)">1.4</text>
+     </g>
+    </g>
+    <g id="text_128">
+     <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="711.221588" y="166.22775" transform="rotate(-90 711.221588 166.22775)">Charge / capacité</text>
+    </g>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAABQAAAGRCAYAAABlg5PSAAACAklEQVR4nO2dQW7kQAwDaUL//2sOOeyludh8YbhAOyU9oCCCbKltjDHP1/efqFhWuSaqNqg5ZaDvlxycZFdp+okNTnKCy+HZo/dpDc9lv2EFiCb5EF0OTLKrNP2LDW/rhZfDswMWYUqqQFdp2qPXqCG6nNslnxeY0q0B5vDwJAcn2VWadtFDnugPb+uFN23O9R2GZ0p20X9awxuwrtK0R+/KF5Ku0rQuM4bDvGHriSb5EF3O3UBXaYIu+uAknypOb5AcXLBdpYm5Ap420Cv5QpfTBkqXS/bmEDBtHlwOhyfZVZp2HjZqeDmc+yU/ZaDLPBFNcXCSH+BOURlonGSXeVpTLhxfrtK0jxUQU4ybh0O8zoUnWYIF22WeiKaYJ/lpA42727jM0+bw8xrg3cY4yS7ztPPw8xpeDuf+YJt3tzEwh6GZMrwczv2SnzLQZZ6Ippgn+Wn/TMu8nWKcZJd5Gp3cDXSVpp8Oy8C8QHLKwNAk+w1HT7d/F3CA0yZ3A12l6SUdivbhlTaHgAGrtst5wVkOrMN5g2SVgbldcoguB9bh7ApguJwq0FWamANW15sSYg7TBoonObBgu0oT9Q2n2sDQXA5PsnAD1lWadgU0anbAAoLtKk27Aho1vBUwvGC7StP/+GtLbQ5/fw7nBcE+G2xADnN7DkV8vFUbGJjLrtIk/QVOBYOlGbFm5wAAAABJRU5ErkJggg==" id="imageeda57794b1" transform="scale(1 -1) translate(0 -288.72)" x="665.28" y="-21.6" width="14.4" height="288.72"/>
+   <g id="LineCollection_1"/>
+   <g id="patch_6">
+    <path d="M 665.30875 310.37175 
+L 672.51595 310.37175 
+L 679.72315 310.37175 
+L 679.72315 22.08375 
+L 672.51595 22.08375 
+L 665.30875 22.08375 
+L 665.30875 310.37175 
+z
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7288ac5d8b">
+   <rect x="143.57875" y="22.08375" width="491.04" height="288.288"/>
+  </clipPath>
+ </defs>
+</svg>

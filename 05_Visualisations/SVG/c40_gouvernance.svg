@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="628.2pt" height="339.74775pt" viewBox="0 0 628.2 339.74775" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T00:27:44.082317</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 339.74775 
+L 628.2 339.74775 
+L 628.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 50.166 96.59511 
+L 406.17 96.59511 
+Q 418.446 96.59511 418.446 90.38583 
+L 418.446 46.92087 
+Q 418.446 40.71159 406.17 40.71159 
+L 50.166 40.71159 
+Q 37.89 40.71159 37.89 46.92087 
+L 37.89 90.38583 
+Q 37.89 96.59511 50.166 96.59511 
+z
+" clip-path="url(#pcb1d758fd0)" style="fill: #0b1220; stroke: #0b1220; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 50.166 164.89719 
+L 406.17 164.89719 
+Q 418.446 164.89719 418.446 158.68791 
+L 418.446 115.22295 
+Q 418.446 109.01367 406.17 109.01367 
+L 50.166 109.01367 
+Q 37.89 109.01367 37.89 115.22295 
+L 37.89 158.68791 
+Q 37.89 164.89719 50.166 164.89719 
+z
+" clip-path="url(#pcb1d758fd0)" style="fill: #2563eb; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 50.166 233.19927 
+L 406.17 233.19927 
+Q 418.446 233.19927 418.446 226.98999 
+L 418.446 183.52503 
+Q 418.446 177.31575 406.17 177.31575 
+L 50.166 177.31575 
+Q 37.89 177.31575 37.89 183.52503 
+L 37.89 226.98999 
+Q 37.89 233.19927 50.166 233.19927 
+z
+" clip-path="url(#pcb1d758fd0)" style="fill: #06b6d4; stroke: #06b6d4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 50.166 301.50135 
+L 406.17 301.50135 
+Q 418.446 301.50135 418.446 295.29207 
+L 418.446 251.82711 
+Q 418.446 245.61783 406.17 245.61783 
+L 50.166 245.61783 
+Q 37.89 245.61783 37.89 251.82711 
+L 37.89 295.29207 
+Q 37.89 301.50135 50.166 301.50135 
+z
+" clip-path="url(#pcb1d758fd0)" style="fill: #10b981; stroke: #10b981; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 461.412 96.59511 
+L 596.448 96.59511 
+Q 608.724 96.59511 608.724 90.38583 
+L 608.724 46.92087 
+Q 608.724 40.71159 596.448 40.71159 
+L 461.412 40.71159 
+Q 449.136 40.71159 449.136 46.92087 
+L 449.136 90.38583 
+Q 449.136 96.59511 461.412 96.59511 
+z
+" clip-path="url(#pcb1d758fd0)" style="fill: #64748b; stroke: #64748b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 461.412 164.89719 
+L 596.448 164.89719 
+Q 608.724 164.89719 608.724 158.68791 
+L 608.724 115.22295 
+Q 608.724 109.01367 596.448 109.01367 
+L 461.412 109.01367 
+Q 449.136 109.01367 449.136 115.22295 
+L 449.136 158.68791 
+Q 449.136 164.89719 461.412 164.89719 
+z
+" clip-path="url(#pcb1d758fd0)" style="fill: #f59e0b; stroke: #f59e0b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 461.412 233.19927 
+L 596.448 233.19927 
+Q 608.724 233.19927 608.724 226.98999 
+L 608.724 183.52503 
+Q 608.724 177.31575 596.448 177.31575 
+L 461.412 177.31575 
+Q 449.136 177.31575 449.136 183.52503 
+L 449.136 226.98999 
+Q 449.136 233.19927 461.412 233.19927 
+z
+" clip-path="url(#pcb1d758fd0)" style="fill: #8b5cf6; stroke: #8b5cf6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="228.168" y="58.724927" transform="rotate(-0 228.168 58.724927)">CODIR / Sponsor</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(125.136344 75.75518)">Décisions &gt; 250 kMAD, contingence, réserve de management</text>
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(151.806406 84.168172)">Revue mensuelle (VAN, EAC, risques critiques)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="228.168" y="127.064214" transform="rotate(-0 228.168 127.064214)">Comité de pilotage</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(142.195969 144.139272)">Changements 50–250 kMAD, arbitrage délais/coûts</text>
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(203.177656 152.552264)">Hebdomadaire</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="228.168" y="195.424887" transform="rotate(-0 228.168 195.424887)">Chef de projet + PMO</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="228.168" y="216.49043" transform="rotate(-0 228.168 216.49043)">Plan de management, EVM, registre des risques, reporting</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="228.168" y="264.605874" transform="rotate(-0 228.168 264.605874)">Équipes : MOE, entreprises, HSE, qualité</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="228.168" y="284.949928" transform="rotate(-0 228.168 284.949928)">Exécution, contrôles, réunions de chantier hebdomadaires</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 228.168 96.59511 
+Q 228.168 102.80439 228.168 107.672029 
+" style="fill: none; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 230.168 103.672029 
+L 228.168 107.672029 
+L 226.168 103.672029 
+z
+" style="fill: #0b1220; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 228.168 164.89719 
+Q 228.168 171.10647 228.168 175.974109 
+" style="fill: none; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 230.168 171.974109 
+L 228.168 175.974109 
+L 226.168 171.974109 
+z
+" style="fill: #0b1220; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 228.168 233.19927 
+Q 228.168 239.40855 228.168 244.276189 
+" style="fill: none; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 230.168 240.276189 
+L 228.168 244.276189 
+L 226.168 240.276189 
+z
+" style="fill: #0b1220; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(493.65125 66.217569)">Banques / assureurs</text>
+    <text style="font-size: 8px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(493.59625 75.03085)">reporting trimestriel</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(484.199375 134.754258)">Comité des changements</text>
+    <text style="font-size: 8px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(519.376875 143.511758)">(CCB)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(495.08 202.970322)">PMIS (Excel / Dash)</text>
+    <text style="font-size: 8px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(490.030625 211.627197)">source unique des KPI</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="314.1" y="16.08375" transform="rotate(-0 314.1 16.08375)">Diagramme de gouvernance du projet</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcb1d758fd0">
+   <rect x="7.2" y="22.08375" width="613.8" height="310.464"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,16 @@
+﻿id;name;power;interest;current;desired;expectations;strategy;quadrant;gap;priority
+S01;Direction générale / CODIR;5;5;4;5;Rentabilité, respect du budget et des délais;Gérer de près : revue mensuelle, dashboard exécutif;Gérer de près;1;50
+S02;Banques & financeurs;5;4;4;4;Respect des covenants (DSCR), reporting trimestriel;Gérer de près : reporting financier, visites de chantier;Gérer de près;0;20
+S03;Chef de projet / PMO;4;5;5;5;Clarté du mandat, moyens, décisions rapides;Impliquer en continu;Gérer de près;0;20
+S04;Maître d'œuvre (architecte + BET);4;5;4;5;Études validées à temps, honoraires, périmètre stable;Gérer de près : revues de conception;Gérer de près;1;40
+S05;Entreprise gros œuvre;3;5;3;4;Paiements à temps, accès chantier, plans fiables;Informer et motiver : réunions hebdo;Informer;1;30
+S06;Charpentier métallique;3;5;3;4;Commande ferme, acomptes, planning de montage;Informer et motiver;Informer;1;30
+S07;Intégrateur WMS / automatisation;3;4;3;4;Spécifications stables, accès site, interfaces ERP;Informer : ateliers de conception;Informer;1;24
+S08;Agence Urbaine / Rokhas / Commune;5;2;3;4;Dossier conforme, respect des PLU et normes;Maintenir satisfait : dépôt anticipé, suivi;Maintenir satisfait;1;20
+S09;Protection civile / Inspection du travail;4;2;3;4;Conformité sécurité incendie et Code du travail;Maintenir satisfait : audits préventifs;Maintenir satisfait;1;16
+S10;Gestionnaire de réseaux (élec./eau);3;2;2;3;Demandes de raccordement anticipées;Surveiller : calendrier de raccordement;Surveiller;1;12
+S11;Assureurs (TRC, décennale);3;3;3;4;Plan de prévention, conformité, déclarations;Surveiller : audits de risque;Surveiller;1;18
+S12;Riverains & collectivité;2;4;2;4;Nuisances limitées, circulation, emploi local;Informer : réunions publiques, charte chantier;Informer;2;24
+S13;Clients logistiques futurs (locataires);3;4;2;4;Date de livraison, capacités, services;Impliquer : pré-commercialisation, visites;Informer;2;36
+S14;Bureau de contrôle;3;3;4;4;Accès aux contrôles, documents à jour;Surveiller : planning des contrôles;Surveiller;0;9
+S15;Coordinateur SPS / HSE;3;4;4;5;Plan de prévention appliqué, formation;Impliquer;Informer;1;24

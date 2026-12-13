@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="628.2pt" height="306.624375pt" viewBox="0 0 628.2 306.624375" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T00:27:43.000240</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 306.624375 
+L 628.2 306.624375 
+L 628.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 31.752 180.228375 
+L 56.304 180.228375 
+Q 68.58 180.228375 68.58 174.684375 
+L 68.58 146.964375 
+Q 68.58 141.420375 56.304 141.420375 
+L 31.752 141.420375 
+Q 19.476 141.420375 19.476 146.964375 
+L 19.476 174.684375 
+Q 19.476 180.228375 31.752 180.228375 
+z
+" clip-path="url(#pcd8a884510)" style="fill: #0b1220; stroke: #0b1220; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 185.202 99.840375 
+C 190.08545 99.840375 194.769544 98.964149 198.222664 97.404675 
+C 201.675785 95.845201 203.616 93.729804 203.616 91.524375 
+C 203.616 89.318946 201.675785 87.203549 198.222664 85.644075 
+C 194.769544 84.084601 190.08545 83.208375 185.202 83.208375 
+C 180.31855 83.208375 175.634456 84.084601 172.181336 85.644075 
+C 168.728215 87.203549 166.788 89.318946 166.788 91.524375 
+C 166.788 93.729804 168.728215 95.845201 172.181336 97.404675 
+C 175.634456 98.964149 180.31855 99.840375 185.202 99.840375 
+z
+" clip-path="url(#pcd8a884510)" style="fill: #f59e0b"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 522.792 110.928375 
+L 596.448 110.928375 
+Q 608.724 110.928375 608.724 105.384375 
+L 608.724 77.664375 
+Q 608.724 72.120375 596.448 72.120375 
+L 522.792 72.120375 
+Q 510.516 72.120375 510.516 77.664375 
+L 510.516 105.384375 
+Q 510.516 110.928375 522.792 110.928375 
+z
+" clip-path="url(#pcd8a884510)" style="fill: #10b981; stroke: #10b981; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 185.202 238.440375 
+C 190.08545 238.440375 194.769544 237.564149 198.222664 236.004675 
+C 201.675785 234.445201 203.616 232.329804 203.616 230.124375 
+C 203.616 227.918946 201.675785 225.803549 198.222664 224.244075 
+C 194.769544 222.684601 190.08545 221.808375 185.202 221.808375 
+C 180.31855 221.808375 175.634456 222.684601 172.181336 224.244075 
+C 168.728215 225.803549 166.788 227.918946 166.788 230.124375 
+C 166.788 232.329804 168.728215 234.445201 172.181336 236.004675 
+C 175.634456 237.564149 180.31855 238.440375 185.202 238.440375 
+z
+" clip-path="url(#pcd8a884510)" style="fill: #f59e0b"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 522.792 249.528375 
+L 596.448 249.528375 
+Q 608.724 249.528375 608.724 243.984375 
+L 608.724 216.264375 
+Q 608.724 210.720375 596.448 210.720375 
+L 522.792 210.720375 
+Q 510.516 210.720375 510.516 216.264375 
+L 510.516 243.984375 
+Q 510.516 249.528375 522.792 249.528375 
+z
+" clip-path="url(#pcd8a884510)" style="fill: #ef4444; stroke: #ef4444; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(33.281125 154.841797)">Étude</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(27.823625 163.498672)">géotech.</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(28.441125 172.350703)">compl. ?</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 68.58 160.824375 
+Q 114.615 126.174375 159.578072 92.331202 
+" style="fill: none; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 155.179453 93.138761 
+L 159.578072 92.331202 
+L 157.584948 96.334633 
+z
+" style="fill: #0b1220; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'Segoe UI'; fill: #10b981" transform="translate(84.882875 63.331)">Réaliser l'étude</text>
+    <text style="font-size: 8px; font-family: 'Segoe UI'; fill: #10b981" transform="translate(90.616 72.120375)">coût 0,35 M</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="185.202" y="93.594687" transform="rotate(-0 185.202 93.594687)">C</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 203.616 85.980375 
+Q 289.548 74.892375 374.14939 63.976067 
+" style="fill: none; stroke: #64748b; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 369.926336 62.504396 
+L 374.14939 63.976067 
+L 370.438222 66.471508 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 203.616 97.068375 
+Q 289.548 108.156375 374.14939 119.072683 
+" style="fill: none; stroke: #64748b; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 370.438222 116.577242 
+L 374.14939 119.072683 
+L 369.926336 120.544354 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: start" x="215.892" y="67.962375" transform="rotate(-0 215.892 67.962375)">Sol défavorable p = 30%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: start" x="215.892" y="123.402375" transform="rotate(-0 215.892 123.402375)">Sol correct p = 70%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: start" x="387.756" y="65.990078" transform="rotate(-0 387.756 65.990078)">Surcoût + retard : 1,71 M</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: start" x="387.756" y="121.314687" transform="rotate(-0 387.756 121.314687)">0,35 M</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="559.62" y="93.853477" transform="rotate(-0 559.62 93.853477)">EMV = 0,76 M</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 68.58 160.824375 
+Q 114.615 195.474375 159.578072 229.317548 
+" style="fill: none; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 157.584948 225.314117 
+L 159.578072 229.317548 
+L 155.179453 228.509989 
+z
+" style="fill: #0b1220; stroke: #0b1220; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ef4444" x="111.546" y="249.528375" transform="rotate(-0 111.546 249.528375)">Ne pas réaliser</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="185.202" y="232.194687" transform="rotate(-0 185.202 232.194687)">C</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 203.616 224.580375 
+Q 289.548 213.492375 374.14939 202.576067 
+" style="fill: none; stroke: #64748b; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 369.926336 201.104396 
+L 374.14939 202.576067 
+L 370.438222 205.071508 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 203.616 235.668375 
+Q 289.548 246.756375 374.14939 257.672683 
+" style="fill: none; stroke: #64748b; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 370.438222 255.177242 
+L 374.14939 257.672683 
+L 369.926336 259.144354 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: start" x="215.892" y="206.562375" transform="rotate(-0 215.892 206.562375)">Sol défavorable p = 30%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: start" x="215.892" y="262.002375" transform="rotate(-0 215.892 262.002375)">Sol correct p = 70%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: start" x="387.756" y="204.590078" transform="rotate(-0 387.756 204.590078)">Surcoût + retard : 3,65 M</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'Segoe UI'; text-anchor: start" x="387.756" y="259.914688" transform="rotate(-0 387.756 259.914688)">0,00 M</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="559.62" y="232.453477" transform="rotate(-0 559.62 232.453477)">EMV = 1,09 M</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="314.1" y="16.224375" transform="rotate(-0 314.1 16.224375)">Arbre de décision – Réaliser l'étude (valeur de l'information = 0,34 M MAD)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcd8a884510">
+   <rect x="7.2" y="22.224375" width="613.8" height="277.2"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="711.9pt" height="341.939625pt" viewBox="0 0 711.9 341.939625" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T00:27:45.202555</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 341.939625 
+L 711.9 341.939625 
+L 711.9 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 28.125 92.577705 
+L 209.475 92.577705 
+Q 223.425 92.577705 223.425 86.368425 
+L 223.425 52.217385 
+Q 223.425 46.008105 209.475 46.008105 
+L 28.125 46.008105 
+Q 14.175 46.008105 14.175 52.217385 
+L 14.175 86.368425 
+Q 14.175 92.577705 28.125 92.577705 
+z
+" clip-path="url(#p555391c881)" style="fill: #2563eb; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 261.7875 92.577705 
+L 443.1375 92.577705 
+Q 457.0875 92.577705 457.0875 86.368425 
+L 457.0875 52.217385 
+Q 457.0875 46.008105 443.1375 46.008105 
+L 261.7875 46.008105 
+Q 247.8375 46.008105 247.8375 52.217385 
+L 247.8375 86.368425 
+Q 247.8375 92.577705 261.7875 92.577705 
+z
+" clip-path="url(#p555391c881)" style="fill: #06b6d4; stroke: #06b6d4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 495.45 92.577705 
+L 676.8 92.577705 
+Q 690.75 92.577705 690.75 86.368425 
+L 690.75 52.217385 
+Q 690.75 46.008105 676.8 46.008105 
+L 495.45 46.008105 
+Q 481.5 46.008105 481.5 52.217385 
+L 481.5 86.368425 
+Q 481.5 92.577705 495.45 92.577705 
+z
+" clip-path="url(#p555391c881)" style="fill: #10b981; stroke: #10b981; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="118.8" y="71.942221" transform="rotate(-0 118.8 71.942221)">6e édition (2017)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(17.6625 118.137027)">10 domaines de connaissance, 5 groupes</text>
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(17.6625 127.652961)">de processus, 49 processus</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #334155" transform="translate(17.6625 186.72818)">Référentiel principal de ce travail :</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #334155" transform="translate(17.6625 196.550664)">processus, ITTO (entrées, outils et</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #334155" transform="translate(17.6625 206.373148)">techniques, sorties), approche prédictive avec</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #334155" transform="translate(17.6625 216.195633)">compléments agiles.</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 223.425 69.292905 
+Q 235.63125 69.292905 245.601432 69.292905 
+" style="fill: none; stroke: #0b1220; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 241.601432 67.292905 
+L 245.601432 69.292905 
+L 241.601432 71.292905 
+z
+" style="fill: #0b1220; stroke: #0b1220; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="352.4625" y="71.942221" transform="rotate(-0 352.4625 71.942221)">7e édition (2021)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(251.325 118.137027)">12 principes de management de projet et</text>
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(251.325 127.753742)">8 domaines de performance ; modèles,</text>
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(251.325 137.328801)">méthodes et artefacts</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #334155" transform="translate(251.325 186.72818)">Passage d'une logique de processus à une</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #334155" transform="translate(251.325 196.597414)">logique de principes et de résultats ;</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #334155" transform="translate(251.325 206.466648)">approche adaptable (prédictive, agile,</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #334155" transform="translate(251.325 216.335883)">hybride) ; création de valeur.</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 457.0875 69.292905 
+Q 469.29375 69.292905 479.263932 69.292905 
+" style="fill: none; stroke: #0b1220; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 475.263932 67.292905 
+L 479.263932 69.292905 
+L 475.263932 71.292905 
+z
+" style="fill: #0b1220; stroke: #0b1220; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(534.676563 66.433921)">8e édition (publiée en</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(547.589844 77.450522)">novembre 2025)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(484.9875 118.237809)">6 principes et 7 domaines de performance</text>
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Segoe UI'; fill: #0b1220" transform="translate(484.9875 127.712086)">(selon la présentation du PMI)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #334155" transform="translate(484.9875 186.72818)">Structure rationalisée prolongeant la 7e</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #334155" transform="translate(484.9875 196.597414)">édition ; plus de repères sur l'IA, les PMO et</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #334155" transform="translate(484.9875 206.419898)">les approvisionnements ; réintroduction non</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #334155" transform="translate(484.9875 216.114508)">prescriptive de conseils de processus.</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #334155" transform="translate(484.9875 225.936992)">Vérifier le détail sur le guide publié.</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="355.95" y="18.275625" transform="rotate(-0 355.95 18.275625)">Évolution du PMBOK® Guide : 6e (2017) → 7e (2021) → 8e (2025)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p555391c881">
+   <rect x="7.2" y="24.275625" width="697.5" height="310.464"/>
+  </clipPath>
+ </defs>
+</svg>

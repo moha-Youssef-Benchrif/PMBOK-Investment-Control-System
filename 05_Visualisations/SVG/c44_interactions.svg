@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="628.2pt" height="361.92375pt" viewBox="0 0 628.2 361.92375" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T00:27:46.494971</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 361.92375 
+L 628.2 361.92375 
+L 628.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 254.912143 203.37255 
+L 373.287857 203.37255 
+Q 379.864286 203.37255 379.864286 198.38295 
+L 379.864286 178.42455 
+Q 379.864286 173.43495 373.287857 173.43495 
+L 254.912143 173.43495 
+Q 248.335714 173.43495 248.335714 178.42455 
+L 248.335714 198.38295 
+Q 248.335714 203.37255 254.912143 203.37255 
+z
+" clip-path="url(#p254f0a2ccc)" style="fill: #0b1220; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 20.352857 86.94855 
+L 147.497143 86.94855 
+Q 154.073571 86.94855 154.073571 81.95895 
+L 154.073571 62.00055 
+Q 154.073571 57.01095 147.497143 57.01095 
+L 20.352857 57.01095 
+Q 13.776429 57.01095 13.776429 62.00055 
+L 13.776429 81.95895 
+Q 13.776429 86.94855 20.352857 86.94855 
+z
+" clip-path="url(#p254f0a2ccc)" style="fill: #f59e0b; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 162.842143 62.00055 
+L 289.986429 62.00055 
+Q 296.562857 62.00055 296.562857 57.01095 
+L 296.562857 37.05255 
+Q 296.562857 32.06295 289.986429 32.06295 
+L 162.842143 32.06295 
+Q 156.265714 32.06295 156.265714 37.05255 
+L 156.265714 57.01095 
+Q 156.265714 62.00055 162.842143 62.00055 
+z
+" clip-path="url(#p254f0a2ccc)" style="fill: #2563eb; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 349.174286 62.00055 
+L 476.318571 62.00055 
+Q 482.895 62.00055 482.895 57.01095 
+L 482.895 37.05255 
+Q 482.895 32.06295 476.318571 32.06295 
+L 349.174286 32.06295 
+Q 342.597857 32.06295 342.597857 37.05255 
+L 342.597857 57.01095 
+Q 342.597857 62.00055 349.174286 62.00055 
+z
+" clip-path="url(#p254f0a2ccc)" style="fill: #ef4444; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 469.742143 128.52855 
+L 596.886429 128.52855 
+Q 603.462857 128.52855 603.462857 123.53895 
+L 603.462857 103.58055 
+Q 603.462857 98.59095 596.886429 98.59095 
+L 469.742143 98.59095 
+Q 463.165714 98.59095 463.165714 103.58055 
+L 463.165714 123.53895 
+Q 463.165714 128.52855 469.742143 128.52855 
+z
+" clip-path="url(#p254f0a2ccc)" style="fill: #10b981; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 480.702857 261.58455 
+L 607.847143 261.58455 
+Q 614.423571 261.58455 614.423571 256.59495 
+L 614.423571 236.63655 
+Q 614.423571 231.64695 607.847143 231.64695 
+L 480.702857 231.64695 
+Q 474.126429 231.64695 474.126429 236.63655 
+L 474.126429 256.59495 
+Q 474.126429 261.58455 480.702857 261.58455 
+z
+" clip-path="url(#p254f0a2ccc)" style="fill: #8b5cf6; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 294.370714 344.74455 
+L 421.515 344.74455 
+Q 428.091429 344.74455 428.091429 339.75495 
+L 428.091429 319.79655 
+Q 428.091429 314.80695 421.515 314.80695 
+L 294.370714 314.80695 
+Q 287.794286 314.80695 287.794286 319.79655 
+L 287.794286 339.75495 
+Q 287.794286 344.74455 294.370714 344.74455 
+z
+" clip-path="url(#p254f0a2ccc)" style="fill: #06b6d4; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 31.313571 294.84855 
+L 158.457857 294.84855 
+Q 165.034286 294.84855 165.034286 289.85895 
+L 165.034286 269.90055 
+Q 165.034286 264.91095 158.457857 264.91095 
+L 31.313571 264.91095 
+Q 24.737143 264.91095 24.737143 269.90055 
+L 24.737143 289.85895 
+Q 24.737143 294.84855 31.313571 294.84855 
+z
+" clip-path="url(#p254f0a2ccc)" style="fill: #64748b; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(284.070938 186.578086)">INTÉGRATION</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(280.622813 196.422539)">(Chef de projet)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(49.357469 69.771297)">Approvisionnements</text>
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(50.012375 78.143914)">retard livraison acier</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 277.620538 169.952203 
+Q 210.243506 117.044886 129.854882 94.719946 
+" style="fill: none; stroke: #f59e0b; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 133.173847 97.717357 
+L 129.854882 94.719946 
+L 134.24419 93.863221 
+z
+" style="fill: #f59e0b; stroke: #f59e0b; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(208.531129 45.632059)">Échéancier</text>
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(192.879879 53.85609)">+3 mois de chantier</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 295.431841 158.305861 
+Q 279.639623 116.065962 250.344467 84.7814 
+" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 251.618668 89.068172 
+L 250.344467 84.7814 
+L 254.538405 86.334103 
+z
+" style="fill: #2563eb; stroke: #2563eb; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(403.115804 44.933215)">Coûts</text>
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(369.656804 53.283121)">surcoûts d'immobilisation</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 334.613534 159.005429 
+Q 369.04143 126.009247 387.235101 84.358838 
+" style="fill: none; stroke: #ef4444; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 383.80115 87.223795 
+L 387.235101 84.358838 
+L 387.466696 88.824973 
+z
+" style="fill: #ef4444; stroke: #ef4444; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(521.249879 111.476059)">Qualité</text>
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(484.822129 119.78084)">renforcement des fondations</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 354.081244 174.753379 
+Q 424.190337 165.472342 483.403447 131.06366 
+" style="fill: none; stroke: #10b981; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 478.940115 131.344139 
+L 483.403447 131.06366 
+L 480.949831 134.802613 
+z
+" style="fill: #10b981; stroke: #10b981; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(531.480875 244.257598)">Risques</text>
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(493.770031 252.740652)">non-conformité géotechnique</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 355.692986 198.92275 
+Q 421.521181 230.324893 492.130178 233.880492 
+" style="fill: none; stroke: #8b5cf6; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 488.235825 231.681853 
+L 492.130178 233.880492 
+L 488.034655 235.676791 
+z
+" style="fill: #8b5cf6; stroke: #8b5cf6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(329.176857 327.526922)">Parties prenantes</text>
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(306.647013 335.980289)">informer assureurs et direction</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 324.141739 220.783499 
+Q 328.003599 258.026878 344.824445 288.955699 
+" style="fill: none; stroke: #06b6d4; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 344.670335 284.48622 
+L 344.824445 288.955699 
+L 341.156395 286.397299 
+z
+" style="fill: #06b6d4; stroke: #06b6d4; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(78.812902 277.741953)">Périmètre</text>
+    <text style="font-size: 7.6px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(63.230527 285.965984)">changement de lot</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 275.684191 204.434295 
+Q 202.713558 219.068745 142.839337 259.393989 
+" style="fill: none; stroke: #64748b; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 147.274273 258.81837 
+L 142.839337 259.393989 
+L 145.039804 255.500668 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #0b1220" x="314.1" y="16.08375" transform="rotate(-0 314.1 16.08375)">Interactions entre domaines : un changement se propage en cascade (exemple : retard de livraison d'acier)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p254f0a2ccc">
+   <rect x="7.2" y="22.08375" width="613.8" height="332.64"/>
+  </clipPath>
+ </defs>
+</svg>

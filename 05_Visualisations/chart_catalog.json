@@ -1,0 +1,492 @@
+[
+ {
+  "id": "c10_courbes_en_S",
+  "title": "Courbes en S : PV, EV, AC et prévision",
+  "unit": "M MAD cumulés par mois",
+  "legend": "PV bleu, EV vert, AC orange, prévision pointillée",
+  "interpretation": "À M9 : PV = 35,4 M, EV = 32,9 M, AC = 34,7 M MAD ; CPI = 0,947 et SPI = 0,929 : le projet dépense plus et avance moins que prévu. La prévision ascendante atteint 82,7 M MAD, soit 2,7 M de plus que le BAC mais sous la baseline avec contingence.",
+  "recommendation": "Maintenir un reporting mensuel ; déclencher le plan correctif si l'EAC dépasse 88 M MAD ; ne pas consommer la réserve de management sans accord du sponsor.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c12_CPI_SPI",
+  "title": "Courbes CPI et SPI",
+  "unit": "indice sans unité",
+  "legend": "orange = CPI, bleu = SPI, pointillés = seuils",
+  "interpretation": "Le SPI décroche dès le milieu de la phase terrassement (retard de permis et purges de sol) et atteint 0,929 à M9 ; le CPI se dégrade (0,947), signe que le surcoût est lié au sol et à l'acier plus qu'à la productivité.",
+  "recommendation": "Traiter d'abord le SPI (fast tracking du chemin critique) puis consolider le CPI par renégociation des lots à venir.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c11_waterfall_ecarts",
+  "title": "Waterfall des écarts budgétaires",
+  "unit": "M MAD (axe tronqué à 78)",
+  "legend": "rouge = dépassement, vert = économie",
+  "interpretation": "L'EAC ré-estimé (82,7 M) dépasse le BAC de 2,70 M MAD ; le poste le plus dérivé est « Gros œuvre » (2,26 M), à relier au sol (B03) et à l'acier (C01).",
+  "recommendation": "Cibler la renégociation et la maîtrise sur le poste dominant ; consommer la contingence uniquement via le registre des changements.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c26_cash_flows",
+  "title": "Cash-flows prévisionnels",
+  "unit": "M MAD",
+  "legend": "rouge = CAPEX, vert = FCF, turquoise = FCF Y10 avec valeur résiduelle, ligne = cumul",
+  "interpretation": "Le projet décaisse 88,0 M MAD puis génère un FCF de 4,3 M (Y1) à 15,5 M MAD (Y4) ; le cumul devient positif 6,7 ans après la mise en service. L'année 10 pèse fortement via la valeur résiduelle (78 % du flux).",
+  "recommendation": "Vérifier la valeur résiduelle par une expertise immobilière : elle porte une part déterminante de la VAN.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c27_VAN_taux",
+  "title": "Courbe de VAN selon le taux d'actualisation",
+  "unit": "M MAD vs %",
+  "legend": "point rouge = TRI, point noir = VAN au WACC",
+  "interpretation": "La VAN s'annule au TRI de 11,8 %, proche du WACC de 10,2 % : la marge de sécurité n'est que de 1,6 point de taux.",
+  "recommendation": "Ne pas valider l'investissement sans plan de réduction du risque de marché : un choc d'environ +1,6 point de WACC annule la VAN.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c14_tornado",
+  "title": "Tornado Chart de la VAN",
+  "unit": "M MAD",
+  "legend": "rouge = effet défavorable, vert = effet favorable",
+  "interpretation": "Le prix de vente domine (amplitude 35,5 M MAD), devant le volume et les coûts d'exploitation ; le CAPEX et le WACC viennent ensuite. Le retard de mise en service a l'effet isolé le plus faible (amplitude 2,9 M MAD) ; il compte surtout en cumul avec les autres chocs (scénario combiné sévère).",
+  "recommendation": "Sécuriser les prix et l'occupation (baux longue durée indexés) avant de chercher des économies de CAPEX.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c15_histogramme_MC_VAN",
+  "title": "Histogramme Monte Carlo de la VAN",
+  "unit": "M MAD ; fréquence",
+  "legend": "rouge = VAN négative",
+  "interpretation": "VAN moyenne 1,23 M, médiane 1,02 M ; P10 = -12,0 M et P90 = 14,8 M MAD. Probabilité de VAN négative : 46,4 %.",
+  "recommendation": "La décision d'investir doit s'appuyer sur la distribution et non sur la seule VAN centrale ; fixer un seuil de P(VAN<0) acceptable par le CODIR (ex. ≤ 30 %).",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c16_courbes_cumulatives",
+  "title": "Courbes de distribution cumulative",
+  "unit": "probabilité vs M MAD",
+  "legend": "rouge = seuils critiques",
+  "interpretation": "P(coût final > baseline 88 M) = 25,4 % ; P(> financement 90 M) = 7,8 %. Le P80 du coût final est 88,5 M MAD.",
+  "recommendation": "Budgéter le reste à faire à 53,8 M MAD (coût final P80 de 88,5 M moins 34,7 M déjà dépensés) ; la contingence P80 correspondante est de 8,5 M MAD au-dessus du BAC.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c28_fan_chart",
+  "title": "Fan Chart du coût cumulé",
+  "unit": "M MAD par mois",
+  "legend": "bandes de percentiles P5–P95 autour de la médiane",
+  "interpretation": "L'incertitude s'élargit après M9 : à terminaison, l'intervalle P10–P90 va de 83,5 à 89,6 M MAD et la fin de chantier de 19,0 à 22,4 mois.",
+  "recommendation": "Actualiser le fan chart chaque mois ; l'élargissement de l'éventail est un signal d'alerte avant la dérive du CPI.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c29_boxplot_retard",
+  "title": "Box plot de la VAN par classe de retard",
+  "unit": "M MAD",
+  "legend": "boîtes : quartiles, moustaches : 1,5 IQR (sans valeurs extrêmes)",
+  "interpretation": "La VAN médiane passe de 2,9 M MAD (retard < 2 mois) à -4,7 M MAD (retard > 6 mois) : chaque mois de retard supplémentaire coûte environ 1,32 M MAD de VAN (effets de retard et de surcoût corrélés).",
+  "recommendation": "Protéger la date de mise en service : pénalités de retard contractuelles et pilotage serré du chemin critique.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c13_matrice_risques",
+  "title": "Matrice des risques 5×5 et heatmap",
+  "unit": "score P×I (1–25)",
+  "legend": "vert ≤ 5, jaune 6–11, orange 12–14, rouge ≥ 15",
+  "interpretation": "5 risques sont critiques (score ≥ 15) avant réponse contre 2 après réponses planifiées. Les risques R03 (acier/béton) et R21 (taux d'occupation) concentrent l'exposition inhérente.",
+  "recommendation": "Maintenir les plans de réponse sur les risques majeurs ; prévoir une revue bimensuelle du registre.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c24_matrice_VAN",
+  "title": "Matrice de sensibilité de la VAN / heatmap de rentabilité",
+  "unit": "M MAD",
+  "legend": "rouge = VAN négative, vert = VAN positive",
+  "interpretation": "La VAN s'annule pour un prix à 95,0 % du plan ou une occupation de 83 % (au lieu de 90 %) ; le moindre glissement combiné prix/occupation bascule en zone rouge.",
+  "recommendation": "Contractualiser dès la conception 60 % de la capacité (baux indexés) pour sécuriser la zone verte.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c25_surface_3D_VAN",
+  "title": "Surface 3D de rentabilité",
+  "unit": "M MAD",
+  "legend": "couleur proportionnelle à la VAN",
+  "interpretation": "La surface est quasi plane (le modèle est linéaire en prix et en volume) et montre la pente forte du prix : 1 point de prix vaut environ 1,8 M MAD de VAN.",
+  "recommendation": "Utiliser la surface comme support pédagogique : la matrice de sensibilité reste l'outil de décision.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c38_scenarios",
+  "title": "Comparaison des scénarios pessimiste / central / optimiste",
+  "unit": "M MAD et %",
+  "legend": "rouge pessimiste, bleu central, vert optimiste",
+  "interpretation": "VAN : -30,3 / 9,0 / 29,7 M MAD ; TRI : 5,8 % / 11,8 % / 15,0 %. Le scénario pessimiste détruit 30,3 M MAD de valeur.",
+  "recommendation": "Soumettre au CODIR le scénario central avec les conditions suspensives (pré-commercialisation, couverture change/taux).",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c22_pareto",
+  "title": "Diagramme de Pareto des non-conformités",
+  "unit": "nombre ; % cumulé",
+  "legend": "barres = effectifs, courbe orange = cumul",
+  "interpretation": "5 causes sur 8 expliquent 82 % des 38 non-conformités ; le béton et les soudures dominent.",
+  "recommendation": "Concentrer le plan d'actions qualité sur le béton et les soudures (règle des 80/20).",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c31_carte_controle",
+  "title": "Carte de contrôle I-MR du béton",
+  "unit": "MPa",
+  "legend": "bleu = lots, rouge = limites de contrôle, orange = limite de spécification",
+  "interpretation": "Moyenne 34,8 MPa, σ estimé 1,97 MPa, Cpk = 0,81 < 1,33 : le procédé est stable (aucun point hors limites) mais insuffisamment capable ; 1 lot(s) sous la limite de 30 MPa.",
+  "recommendation": "Réduire la dispersion (malaxage, humidité des granulats) pour viser Cpk ≥ 1,33 ; inspection renforcée des lots suspects.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c32_heatmap_conformite",
+  "title": "Heatmap de conformité",
+  "unit": "% de conformité",
+  "legend": "rouge = faible conformité, vert = forte",
+  "interpretation": "Conformité globale 89,6 % ; le point faible est « Dallage (planéité) » (83 %).",
+  "recommendation": "Doubler la fréquence de contrôle sur le poste le moins conforme jusqu'à retour ≥ 95 %.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c33_cout_qualite",
+  "title": "Coût de la qualité et de la non-qualité",
+  "unit": "M MAD",
+  "legend": "vert/turquoise = conformité, orange/rouge = non-conformité",
+  "interpretation": "Le coût de non-qualité représente 1,25 M MAD (3,6 % des dépenses) contre 2,75 M MAD de conformité.",
+  "recommendation": "Transférer 0,3 M MAD des défaillances vers la prévention : un dirham de prévention en évite plusieurs de correction.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c09_sankey_financement",
+  "title": "Diagramme de Sankey des flux financiers",
+  "unit": "M MAD",
+  "legend": "largeur proportionnelle aux montants",
+  "interpretation": "Emplois totaux : 90,4 M MAD, financés à 44 % par fonds propres et 56 % par dette ; les intérêts intercalaires (1,9 M) sont intégralement capitalisés.",
+  "recommendation": "Négocier un différé de remboursement couvrant la rampe de montée en charge (année 1) pour tenir un DSCR ≥ 1,2.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c01_mindmap_10_domaines",
+  "title": "Mind map des dix domaines",
+  "unit": "sans unité",
+  "legend": "un domaine par branche avec son livrable clé",
+  "interpretation": "Les dix domaines forment un système : chaque branche pilote un indicateur chiffré du modèle (VAN, EAC, P(VAN<0), score fournisseur, etc.).",
+  "recommendation": "Utiliser la mind map comme table des matières du pilotage : un propriétaire et un KPI par branche.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c02_matrice_49_processus",
+  "title": "Matrice des 49 processus",
+  "unit": "numéros de processus",
+  "legend": "lignes = domaines, colonnes = groupes",
+  "interpretation": "La planification concentre 24 des 49 processus (49 %), la surveillance et maîtrise 12 : le pilotage chiffré (coûts, délais, risques) relève surtout de ces deux groupes.",
+  "recommendation": "Associer à chaque case un livrable et un responsable dans la matrice Excel.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c03_WBS",
+  "title": "WBS hiérarchique",
+  "unit": "M MAD",
+  "legend": "couleur = phase du projet",
+  "interpretation": "Le WBS compte 6 phases et 40 lots ; le budget des lots totalise 80 M MAD (BAC).",
+  "recommendation": "Compléter chaque lot du dictionnaire WBS avec un critère d'acceptation et un responsable.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c05_treemap_budget",
+  "title": "Treemap du budget",
+  "unit": "M MAD",
+  "legend": "surface proportionnelle au montant",
+  "interpretation": "Le gros œuvre pèse 45 % du BAC et les équipements 28 % ; la contingence représente 10 % du BAC.",
+  "recommendation": "Concentrer l'effort de négociation sur les cinq plus gros lots (charpente, convoyeurs, racking, dallage, fondations).",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c04_sunburst_structure",
+  "title": "Sunburst de la structure du projet",
+  "unit": "M MAD",
+  "legend": "anneau interne = phases, externe = lots",
+  "interpretation": "Les phases Structure & Enveloppe et Équipements portent les plus gros montants ; la version interactive HTML permet le drill-down.",
+  "recommendation": "Prioriser le contrôle de coûts sur les deux phases dominantes.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c06_gantt",
+  "title": "Diagramme de Gantt avec chemin critique",
+  "unit": "semaines",
+  "legend": "gris = baseline, couleur = prévu actualisé, plein = avancement, rouge = critique",
+  "interpretation": "Le chemin critique compte 15 activités ; le décalage prévisionnel est de 4 semaines (permis de construire A05 : +3 semaines ; purges du sol B03 : +1 semaine) ; la fin prévue passe de S78 à S82.",
+  "recommendation": "Rattraper les 4 semaines par fast tracking du second œuvre (D) et crashing ciblé des activités critiques physiques (voir l'analyse de crashing).",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c07_reseau_PERT_CPM",
+  "title": "Réseau PERT et chemin critique CPM",
+  "unit": "semaines",
+  "legend": "rouge = chemin critique, bleu = activités avec marge",
+  "interpretation": "Le chemin critique (A01 → A03 → A05 → A10 → B01 → B02 → B03 → B04 → C04 → C05 → D05 → E05 → F02 → F03 → F05) fixe la fin à 78 semaines ; la durée espérée PERT est de 83,3 semaines (σ = 3,2) : la probabilité de tenir 78 semaines n'est que de 5 %.",
+  "recommendation": "Réviser la date contractuelle ou financer le crashing : la baseline est optimiste face à l'asymétrie des durées (P − M > M − O).",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c08_marges",
+  "title": "Marges totale et libre par activité",
+  "unit": "semaines",
+  "legend": "rouge = marge totale nulle, turquoise = marge libre",
+  "interpretation": "15 activités ont une marge nulle ; les activités A06, E04, A09 et E01 disposent de la plus grande souplesse (plus de 25 semaines).",
+  "recommendation": "Surveiller en priorité les activités à marge ≤ 2 semaines (quasi-critiques : E03, A07).",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c17_matrice_RACI",
+  "title": "Matrice RACI",
+  "unit": "sans unité",
+  "legend": "vert = R, rouge = A, orange = C, gris = I",
+  "interpretation": "Chaque lot possède un seul approbateur (A) ; le chef de projet est A ou R dans 12 des 12 lots (A dans 8, R dans 4), ce qui concentre la charge de décision.",
+  "recommendation": "Déléguer l'approbation des lots techniques à la MOE pour éviter le goulot d'étranglement sur le chef de projet.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c18_radar_fournisseurs",
+  "title": "Radar des fournisseurs",
+  "unit": "score 0–100",
+  "legend": "une couleur par fournisseur",
+  "interpretation": "EuroSteel Maroc arrive en tête (89,0/100) grâce à la qualité et aux délais malgré un prix plus élevé ; son TCO (8,86 M MAD) dépasse de 16 % celui de l'offre au TCO le plus bas (Tanger Structures), écart compensé par la qualité, les délais et le risque.",
+  "recommendation": "Retenir le mieux classé sous garanties de bonne exécution et pénalités de retard ; garder le 2ᵉ en offre de secours.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c45_comparatif_offres",
+  "title": "Graphique comparatif des offres / supplier scorecard",
+  "unit": "score /100",
+  "legend": "couleur = critère pondéré",
+  "interpretation": "Le classement est robuste : EuroSteel Maroc reste premier dans 82 % de 2 000 tirages aléatoires de pondérations (Dirichlet). L'offre la moins chère (Oriental Métal) est classée dernière.",
+  "recommendation": "Ne pas retenir le moins-disant : son TCO ne conserve que 50 % de l'économie de prix (0,83 M contre 1,65 M MAD) et sa note de risque n'est que de 50/100 (contre 85).",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c19_pouvoir_interet",
+  "title": "Matrice pouvoir / intérêt",
+  "unit": "échelles 1–5",
+  "legend": "taille = priorité, couleur = écart d'engagement",
+  "interpretation": "4 parties prenantes sont à gérer de près ; l'écart d'engagement le plus fort concerne les riverains et les futurs locataires.",
+  "recommendation": "Organiser une réunion publique avec les riverains et pré-commercialiser auprès des locataires avant le démarrage du gros œuvre.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c35_matrice_engagement",
+  "title": "Matrice et heatmap d'engagement",
+  "unit": "niveaux 1–5",
+  "legend": "bleu = actuel, vert/orange/rouge = souhaité selon l'écart",
+  "interpretation": "Écart moyen = 0,93 niveau ; 2 parties prenantes ont un écart de 2 niveaux.",
+  "recommendation": "Concentrer le plan d'engagement sur les écarts de 2 niveaux avant le démarrage.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c36_reseau_parties_prenantes",
+  "title": "Network graph des parties prenantes",
+  "unit": "sans unité",
+  "legend": "couleur = quadrant, taille = pouvoir",
+  "interpretation": "Le chef de projet est le nœud le plus connecté (degré maximal) : il est le point de passage de la plupart des relations, d'où l'importance d'un PMO d'appui.",
+  "recommendation": "Créer un PMO de soutien pour éviter la saturation du chef de projet.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c34_reseau_communication",
+  "title": "Communication Network Graph et nombre de canaux",
+  "unit": "canaux",
+  "legend": "épaisseur = fréquence des échanges",
+  "interpretation": "Passer de 12 à 25 acteurs fait passer le nombre de canaux de 66 à 300 : un point de contact unique (PMO) est indispensable.",
+  "recommendation": "Instaurer un reporting hiérarchisé (hebdomadaire, mensuel, trimestriel) plutôt que des échanges bilatéraux.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c21_ishikawa",
+  "title": "Diagramme d'Ishikawa",
+  "unit": "sans unité",
+  "legend": "arêtes = familles de causes (6M)",
+  "interpretation": "Les causes dominantes relèvent de la matière (humidité des granulats) et de la mesure ; l'analyse des 5 pourquoi pointe l'absence d'étalonnage du malaxeur et de correction de l'eau d'apport.",
+  "recommendation": "Étalonner le malaxeur chaque semaine, mesurer l'humidité des granulats et corriger la formulation avant chaque coulée.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c21b_5_pourquoi",
+  "title": "Méthode des 5 pourquoi",
+  "unit": "sans unité",
+  "legend": "de gauche à droite : du symptôme à la cause racine",
+  "interpretation": "La cause racine est organisationnelle (procédure absente), pas humaine : la correction est durable.",
+  "recommendation": "Intégrer le contrôle d'humidité au plan qualité et l'auditer.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c23_heatmap_ressources",
+  "title": "Resource Allocation Heatmap",
+  "unit": "% de la capacité",
+  "legend": "rouge = surcharge",
+  "interpretation": "Surcharge sur R06, R08 : 12 semaines-ressources en dépassement (14 unités-semaines au total) ; le nivellement sous contraintes porte la durée à 82 semaines (+4).",
+  "recommendation": "Louer une seconde équipe MEP et renforcer l'équipe d'installation racking pour garder les 78 semaines.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c23b_histogramme_ressources",
+  "title": "Histogramme des ressources",
+  "unit": "unités × semaines",
+  "legend": "rouge = surcharge",
+  "interpretation": "Les surcharges se concentrent sur les semaines 56 à 61 (démarrage simultané de D01–D04 et de l'installation racking).",
+  "recommendation": "Étaler D01–D04 dans leurs marges (3 à 5 semaines) ou ajouter une équipe temporaire.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c48_matrice_tracabilite",
+  "title": "Matrice de traçabilité des exigences",
+  "unit": "1 = lien",
+  "legend": "bleu = exigence couverte par le lot",
+  "interpretation": "Les 22 exigences sont toutes rattachées à au moins un lot de travail ; 25 lots sur 40 portent au moins une exigence, les 15 autres n'en portent aucune propre (A01, A02, A03, A04, A07, A08, A09, A11, B02, B03, C01, C02, D05, D07, F03).",
+  "recommendation": "Vérifier que les lots sans exigence propre (études, appels d'offres, fabrication) sont couverts indirectement, et mettre à jour la matrice à chaque changement de périmètre (CH05 par exemple).",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c30_arbre_decision",
+  "title": "Arbre de décision (étude géotechnique complémentaire)",
+  "unit": "M MAD (EMV)",
+  "legend": "vert = branche recommandée",
+  "interpretation": "L'étude complémentaire réduit l'espérance de coût de 1,09 à 0,76 M MAD : elle vaut 0,34 M MAD.",
+  "recommendation": "Réaliser l'étude : elle est rentable dès que la probabilité d'un sol défavorable dépasse environ 15 % (hypothèse retenue : 30 %).",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c20_roadmap",
+  "title": "Roadmap stratégique",
+  "unit": "mois",
+  "legend": "couleur = voie de travail",
+  "interpretation": "La montée en charge commence à M19 ; les jalons de revue M9 et M14 conditionnent la mise en service.",
+  "recommendation": "Verrouiller les décisions de couverture de change et de pré-commercialisation avant M12.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c40_gouvernance",
+  "title": "Diagramme de gouvernance",
+  "unit": "sans unité",
+  "legend": "niveaux de décision du haut vers le bas",
+  "interpretation": "Trois niveaux de décision avec seuils financiers explicites ; le PMIS est la source unique des indicateurs.",
+  "recommendation": "Formaliser les délégations dans la charte et les rappeler dans chaque comité.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c41_cycle_de_vie",
+  "title": "Cycle de vie du projet vs groupes de processus",
+  "unit": "sans unité",
+  "legend": "haut = phases, bandes = groupes de processus",
+  "interpretation": "Les groupes de processus sont transversaux : la planification domine la phase d'études, l'exécution les phases de travaux, la surveillance et maîtrise toute la durée.",
+  "recommendation": "Planifier les revues de fin de phase (gates) à l'intersection des groupes Surveillance et Clôture.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c42_editions_PMBOK",
+  "title": "Comparaison des éditions du PMBOK",
+  "unit": "sans unité",
+  "legend": "de gauche à droite : chronologie",
+  "interpretation": "Le PMBOK passe d'une logique de processus (6e) à une logique de principes et de domaines de performance (7e, 8e), sans invalider les outils chiffrés (EVM, CPM) utilisés ici.",
+  "recommendation": "Utiliser la 6e édition pour la rigueur des ITTO et les 7e/8e pour l'adaptation et la création de valeur.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c43_architecture_PMIS",
+  "title": "Architecture du système de pilotage",
+  "unit": "sans unité",
+  "legend": "flux de gauche à droite",
+  "interpretation": "L'architecture garantit la cohérence des chiffres entre livrables grâce à une source de données unique.",
+  "recommendation": "Toute modification d'hypothèse doit passer par la feuille 02_Assumptions ou config.py, jamais directement dans un livrable.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c44_interactions",
+  "title": "Diagramme des interactions entre domaines",
+  "unit": "sans unité",
+  "legend": "flèches = propagation des impacts",
+  "interpretation": "Un seul aléa (livraison d'acier) touche sept domaines ; dans le modèle chiffré il déplace la date de fin, le CAPEX final et la VAN.",
+  "recommendation": "Évaluer chaque changement sur les dix domaines via le comité des changements, avec un chiffrage VAN.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c46_heatmap_retards",
+  "title": "Heatmap des retards",
+  "unit": "semaines",
+  "legend": "rouge = glissement le plus fort",
+  "interpretation": "Le glissement atteint 4 semaines sur les activités situées après le permis ; il se propage le long du chemin critique et s'atténue sur les lots à marge.",
+  "recommendation": "Traiter à la source (permis, sol) plutôt que de comprimer chaque activité aval.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c47_courbe_avancement",
+  "title": "Courbe d'avancement",
+  "unit": "% du BAC",
+  "legend": "bleu = plan, vert = physique, orange = financier",
+  "interpretation": "À M9 : 44,2 % planifié, 41,1 % réalisé, 43,4 % dépensé : l'écart entre dépense et avancement matérialise la perte d'efficience.",
+  "recommendation": "Présenter ces trois courbes en tête du dashboard exécutif.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ },
+ {
+  "id": "c37_dashboard_global",
+  "title": "Dashboard global de pilotage",
+  "unit": "variés",
+  "legend": "tuiles KPI + trois graphiques",
+  "interpretation": "Le projet est légèrement en retard et en surcoût, reste dans la baseline avec contingence, mais la rentabilité est fragile (P(VAN<0) élevée).",
+  "recommendation": "Utiliser ce dashboard comme page unique du comité de pilotage mensuel.",
+  "source": "Modèle PMBOK Investment Control System (données fictives)",
+  "data": ""
+ }
+]
