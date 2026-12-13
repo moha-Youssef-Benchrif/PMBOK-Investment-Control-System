@@ -164,7 +164,7 @@ gantt
 
 ```mermaid
 flowchart TD
-    Q{"Commander une étude géotechnique complémentaire ?"}
+    Q(["Commander une étude géotechnique complémentaire ?"])
     Q -->|"Oui, coût de 0,35 M MAD"| Y["Valeur espérée du coût (EMV) : 0,76 M MAD"]
     Q -->|"Non"| N["Valeur espérée du coût (EMV) : 1,09 M MAD"]
     Y --> V["Valeur de l'information : 0,34 M MAD<br/>L'étude est rentable dès que la probabilité d'un sol défavorable dépasse 15 %"]
@@ -199,6 +199,7 @@ Les quatre animations sont générées à partir des résultats du modèle (aucu
 ### Alertes au mois 9
 
 ```mermaid
+%%{init: {"themeVariables": {"pie1": "#EF4444", "pie2": "#F59E0B", "pie3": "#10B981", "pieSectionTextColor": "#FFFFFF"}}}%%
 pie showData
     title 18 règles d'alerte déterministes, aucune IA
     "Critique" : 4
