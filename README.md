@@ -129,7 +129,8 @@ Captures de l'**application Dash réelle** (scénario central, thème clair sauf
     <td width="50%" align="center"><a href="docs/img/app_montecarlo_sombre.png"><img src="docs/img/app_montecarlo_sombre.png" alt="Capture du module Monte Carlo en thème sombre" width="100%"></a><br/><sub><b>15. Monte Carlo</b> en thème sombre.</sub></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><a href="docs/img/app_alerts_sombre.png"><img src="docs/img/app_alerts_sombre.png" alt="Capture du module Alertes en thème sombre" width="50%"></a><br/><sub><b>16. Alertes</b> en thème sombre : les statuts CRITIQUE (rouge) et ATTENTION (orange) restent bien contrastés.</sub></td>
+    <td width="50%" align="center"><a href="docs/img/app_alerts_sombre.png"><img src="docs/img/app_alerts_sombre.png" alt="Capture du module Alertes en thème sombre" width="100%"></a><br/><sub><b>16. Alertes</b> en thème sombre : les statuts CRITIQUE (rouge) et ATTENTION (orange) restent bien contrastés.</sub></td>
+    <td width="50%" align="center"><a href="docs/img/app_risks_sombre.png"><img src="docs/img/app_risks_sombre.png" alt="Capture du module Risques en thème sombre" width="100%"></a><br/><sub><b>10. Risques</b> en thème sombre : matrice 5 × 5, dix plus grandes EMV et registre filtré.</sub></td>
   </tr>
 </table>
 
@@ -681,7 +682,7 @@ Régénérer les animations et les captures de ce README (facultatif) :
 python -m pip install matplotlib pillow websockets
 python 08_Scripts_Generation/make_gifs.py          # 7 animations dans docs/img, environ 3 minutes
 python 08_Scripts_Generation/capture_app.py        # 7 captures (application lancée sur le port 8050, Microsoft Edge requis)
-python 08_Scripts_Generation/capture_app.py 8050 dashboard,montecarlo,alerts docs/img sombre   # captures en thème sombre
+python 08_Scripts_Generation/capture_app.py 8050 dashboard,montecarlo,alerts,risks docs/img sombre   # captures en thème sombre
 ```
 
 > **Chemin court recommandé** : le projet est profond ; clonez-le dans un chemin court (comme `C:\PMBOK`) pour éviter la limite de 260 caractères de Windows.
@@ -711,7 +712,7 @@ Le détail, y compris les limites, figure dans le [rapport de validation](07_Doc
 - **Excel** : pas de VBA ni de Power Query ; les tirages de Monte Carlo sont figés (la VAN de chaque ligne est recalculée en formule) et relançables dans l'application Dash. Les seules erreurs `#N/A` du classeur sont volontaires.
 - **PMBOK® 8e édition** : citée à titre de comparaison seulement ; ses détails restent à vérifier sur le guide publié.
 - **Application Dash** : démonstration mono-utilisateur, sans authentification ni persistance.
-- **Captures** : prises en thème clair avec le scénario central (trois captures en thème sombre : tableau de bord, Monte Carlo et alertes) ; l'application propose deux autres scénarios.
+- **Captures** : prises en thème clair avec le scénario central (quatre captures en thème sombre : tableau de bord, Monte Carlo, alertes et risques) ; l'application propose deux autres scénarios.
 
 ---
 

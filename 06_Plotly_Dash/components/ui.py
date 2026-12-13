@@ -46,8 +46,8 @@ def section(title, *children, sub=None):
 
 
 HEADERS_FR = {"id": "Réf.", "domain": "Domaine", "indicator": "Indicateur", "value": "Valeur", "valeur": "Valeur", "status": "Statut", "recommendation": "Action recommandée", "warn": "Seuil attention", "crit": "Seuil critique",
-              "name": "Libellé", "category": "Catégorie", "p_inh": "P. inhérente", "p_res": "P. résiduelle", "score": "Score inhérent", "score_res": "Score résiduel",
-              "emv_inh": "EMV inhérente", "emv_res": "EMV résiduelle", "strategy": "Stratégie", "owner": "Responsable"}
+              "name": "Libellé", "category": "Catégorie", "p_inh": "P. inhérente (%)", "p_res": "P. résiduelle (%)", "score": "Score inhérent", "score_res": "Score résiduel",
+              "emv_inh": "EMV inhérente (M MAD)", "emv_res": "EMV résiduelle (M MAD)", "strategy": "Stratégie", "owner": "Responsable"}
 
 
 def table(df: pd.DataFrame, page_size=12, status_col=None, id=None, fmt=None, height=None):

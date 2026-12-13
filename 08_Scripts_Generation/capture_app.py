@@ -3,7 +3,7 @@
 Prérequis : l'application tourne déjà (cd 06_Plotly_Dash ; python app.py), Microsoft Edge est installé, et  pip install websockets
 Usage     : python 08_Scripts_Generation/capture_app.py [port] [modules] [dossier_de_sortie] [sombre]
 Exemples  : python 08_Scripts_Generation/capture_app.py 8050 dashboard,alerts
-            python 08_Scripts_Generation/capture_app.py 8050 dashboard docs/img sombre   (thème sombre : app_dashboard_sombre.png, app_montecarlo_sombre.png et app_alerts_sombre.png)
+            python 08_Scripts_Generation/capture_app.py 8050 dashboard docs/img sombre   (thème sombre : app_dashboard_sombre.png, app_montecarlo_sombre.png, app_alerts_sombre.png et app_risks_sombre.png)
 Le script pilote Edge par le protocole DevTools, attend que les graphiques soient affichés, photographie la page, puis ferme Edge.
 """
 import asyncio, base64, json, os, subprocess, sys, tempfile, time, urllib.request
