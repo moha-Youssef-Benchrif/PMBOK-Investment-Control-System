@@ -15,3 +15,7 @@ Pilotage intégré et optimisation de la performance d'un projet d'investissemen
 
 Commencer par 07_Documentation/Guide_Utilisateur.pdf, puis lire 07_Documentation/Rapport_Validation.pdf (ce qui a été testé, ce qui ne l'a pas été, hypothèses à valider).
 Chemins longs : le dossier est volumineux en profondeur ; l'extraire dans un chemin court (ex. C:\PMBOK) pour éviter la limite Windows de 260 caractères.
+
+## Licence
+
+Projet distribué sous licence MIT (voir [LICENSE](LICENSE)). « PMBOK » est une marque du Project Management Institute (PMI) ; ce projet n'est ni affilié à ni approuvé par le PMI. Toutes les données du cas sont fictives.
