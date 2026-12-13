@@ -114,11 +114,16 @@
 
 ## 💻 L'application en images
 
-Captures de l'**application Dash réelle** (scénario central, thème clair), prises sur les seize modules livrés. Cliquez sur une image pour l'agrandir. Pour lancer l'application : voir le [démarrage rapide](#-démarrage-rapide).
+Captures de l'**application Dash réelle** (scénario central, thème clair sauf mention contraire), prises sur les seize modules livrés. Cliquez sur une image pour l'agrandir. Pour lancer l'application : voir le [démarrage rapide](#-démarrage-rapide).
 
 <p align="center">
   <a href="docs/img/app_dashboard.png"><img src="docs/img/app_dashboard.png" alt="Capture du module Tableau de bord : indicateurs clés, courbes en S, VAN par scénario et alertes les plus graves" width="100%"></a><br/>
   <sub><b>1. Tableau de bord exécutif</b> : huit indicateurs clés, courbes en S, VAN par scénario et six alertes les plus graves.</sub>
+</p>
+
+<p align="center">
+  <a href="docs/img/app_dashboard_sombre.png"><img src="docs/img/app_dashboard_sombre.png" alt="Capture du module Tableau de bord en thème sombre" width="100%"></a><br/>
+  <sub><b>Thème sombre</b> : le même tableau de bord après un clic sur « Sombre » dans la barre du haut ; les couleurs de statut restent lisibles.</sub>
 </p>
 
 <table>
@@ -669,6 +674,7 @@ Régénérer les animations et les captures de ce README (facultatif) :
 python -m pip install matplotlib pillow websockets
 python 08_Scripts_Generation/make_gifs.py          # 7 animations dans docs/img, environ 3 minutes
 python 08_Scripts_Generation/capture_app.py        # 7 captures (application lancée sur le port 8050, Microsoft Edge requis)
+python 08_Scripts_Generation/capture_app.py 8050 dashboard docs/img sombre   # capture en thème sombre
 ```
 
 > **Chemin court recommandé** : le projet est profond ; clonez-le dans un chemin court (comme `C:\PMBOK`) pour éviter la limite de 260 caractères de Windows.
@@ -698,7 +704,7 @@ Le détail, y compris les limites, figure dans le [rapport de validation](07_Doc
 - **Excel** : pas de VBA ni de Power Query ; les tirages de Monte Carlo sont figés (la VAN de chaque ligne est recalculée en formule) et relançables dans l'application Dash. Les seules erreurs `#N/A` du classeur sont volontaires.
 - **PMBOK® 8e édition** : citée à titre de comparaison seulement ; ses détails restent à vérifier sur le guide publié.
 - **Application Dash** : démonstration mono-utilisateur, sans authentification ni persistance.
-- **Captures** : prises en thème clair avec le scénario central ; l'application propose aussi un thème sombre et deux autres scénarios.
+- **Captures** : prises en thème clair avec le scénario central (une seule capture en thème sombre, celle du tableau de bord) ; l'application propose deux autres scénarios.
 
 ---
 
