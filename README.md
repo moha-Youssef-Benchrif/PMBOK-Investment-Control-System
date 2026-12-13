@@ -114,7 +114,7 @@
 
 ## 💻 L'application en images
 
-Captures de l'**application Dash réelle** (scénario central, thème clair), prises sur les seize modules livrés. Pour la lancer : voir le [démarrage rapide](#-démarrage-rapide).
+Captures de l'**application Dash réelle** (scénario central, thème clair), prises sur les seize modules livrés. Cliquez sur une image pour l'agrandir. Pour lancer l'application : voir le [démarrage rapide](#-démarrage-rapide).
 
 <p align="center">
   <a href="docs/img/app_dashboard.png"><img src="docs/img/app_dashboard.png" alt="Capture du module Tableau de bord : indicateurs clés, courbes en S, VAN par scénario et alertes les plus graves" width="100%"></a><br/>
@@ -179,7 +179,7 @@ flowchart LR
 Chaque flèche signifie « utilise ». Le module `results` assemble le tout en un seul dictionnaire, lu par tous les livrables.
 
 ```mermaid
-flowchart LR
+flowchart TD
     config[("config<br/>constantes et seuils")]
     dataset["dataset<br/>40 activités · 25 risques<br/>15 parties · 8 offres"]
     schedule["schedule<br/>CPM · PERT · nivellement"]
@@ -213,7 +213,7 @@ flowchart LR
 #### 3. Structure du classeur Excel PMIS (32 feuilles)
 
 ```mermaid
-flowchart LR
+flowchart TD
     subgraph A["Accueil"]
         A1["Accueil<br/>Guide"]
     end
@@ -291,7 +291,6 @@ Chaque règle a deux seuils. Exemple pour le CPI : attention sous 0,95, critique
 
 ```mermaid
 stateDiagram-v2
-    direction LR
     state "Dans la cible" as OK
     state "Attention" as ATT
     state "Critique" as CRIT
@@ -308,7 +307,7 @@ stateDiagram-v2
 
 #### 7. Comment fonctionne la simulation de Monte Carlo
 
-Chaque tirage décrit un « avenir possible » du projet. Les incertitudes sont corrélées par une copule gaussienne (matrice 11 × 11 factorisée par Cholesky), puis propagées dans l'échéancier, les coûts et la finance.
+Chaque tirage décrit un « avenir possible » du projet. Les incertitudes sont corrélées par une copule gaussienne (matrice 11 × 11 factorisée par Cholesky), puis propagées dans l'échéancier, les coûts et la finance. La graine du générateur aléatoire est fixée (20260105) : deux exécutions donnent exactement les mêmes résultats.
 
 ```mermaid
 flowchart TD
@@ -335,7 +334,6 @@ flowchart TD
     C --> FLUX
     T --> FLUX
     FLUX --> OUT["Résultats sur 10 000 tirages<br/>P(VAN &lt; 0) = 46,4 %<br/>P(coût &gt; 88 M) = 25,4 %<br/>contingence P80 = 8,5 M MAD"]
-    SEED["graine fixe 20260105<br/>résultats reproductibles"] -.-> COP
 ```
 
 #### 8. Les 10 domaines du PMBOK® et ce que le projet en tire
@@ -377,6 +375,8 @@ mindmap
 
 #### 9. Décomposition du travail (WBS) en six phases
 
+Les phases se chevauchent : la structure démarre à la semaine 18, avant la fin des fondations (semaine 40), et les équipements courent de la semaine 20 à la semaine 66.
+
 ```mermaid
 flowchart TD
     ROOT["Entrepôt logistique de 15 000 m²<br/>BAC 80,0 M MAD · 40 lots · 78 semaines"]
@@ -386,8 +386,6 @@ flowchart TD
     ROOT --> P4["4. Second œuvre et fluides<br/>7 lots · 16,5 M MAD<br/>semaines 55 à 66 · 1 critique"]
     ROOT --> P5["5. Équipements et WMS<br/>6 lots · 21,5 M MAD<br/>semaines 20 à 66 · 1 critique"]
     ROOT --> P6["6. Tests et réception<br/>5 lots · 1,9 M MAD<br/>semaines 64 à 78 · 3 critiques"]
-    P1 -.-> P2 -.-> P3 -.-> P4 -.-> P6
-    P5 -.-> P6
     classDef ph fill:#EFF6FF,stroke:#2563EB,color:#0F172A
     class P1,P2,P3,P4,P5,P6 ph
 ```
@@ -520,40 +518,37 @@ flowchart LR
 
 ## 🎬 Animations
 
-Les sept animations sont générées à partir des résultats du modèle (aucune valeur saisie à la main) par [`make_gifs.py`](08_Scripts_Generation/make_gifs.py). Chacune s'ouvre sur son résultat final, puis se reconstruit en boucle.
+Les sept animations (la première, le tableau de bord mensuel, ouvre ce document) sont générées à partir des résultats du modèle (aucune valeur saisie à la main) par [`make_gifs.py`](08_Scripts_Generation/make_gifs.py). Chacune s'ouvre sur son résultat final, puis se reconstruit en boucle.
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/img/evm_courbes_en_S.gif" alt="Animation : courbes en S de la valeur planifiée, de la valeur acquise et du coût réel" width="100%"><br/>
-      <sub><b>Courbes en S</b> : PV, EV et AC jusqu'au mois 9 ; le losange rouge est l'EAC (82,7 M MAD).</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/img/chemin_critique.gif" alt="Animation : le diagramme de Gantt se construit lot par lot, puis les activités critiques passent au rouge" width="100%"><br/>
-      <sub><b>Chemin critique</b> : le Gantt se construit lot par lot ; les 15 activités critiques (rouge) fixent les 78 semaines.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/img/monte_carlo_convergence.gif" alt="Animation : histogramme de la VAN qui se construit de 30 à 10 000 tirages" width="100%"><br/>
-      <sub><b>Monte Carlo</b> : l'histogramme de la VAN se construit tirage après tirage ; P(VAN &lt; 0) se stabilise à 46,4 %.</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/img/risques_avant_apres.gif" alt="Animation : les 25 risques glissent de leur cellule inhérente vers leur cellule résiduelle dans la matrice 5 par 5" width="100%"><br/>
-      <sub><b>Risques</b> : les 25 risques glissent de leur cellule inhérente à leur cellule résiduelle ; 5 risques critiques avant réponse, 2 après.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/img/van_scenarios.gif" alt="Animation : VAN cumulée actualisée selon les scénarios pessimiste, central et optimiste" width="100%"><br/>
-      <sub><b>Création de valeur</b> : flux cumulés actualisés des trois scénarios ; le point d'arrivée est la VAN.</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/img/tornado_sensibilite.gif" alt="Animation : diagramme tornado de sensibilité de la VAN" width="100%"><br/>
-      <sub><b>Sensibilité</b> : le prix domine (de −8,8 à +26,7 M MAD pour ±10 %) ; le retard de mise en service pèse le moins.</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/img/evm_courbes_en_S.gif" alt="Animation : courbes en S de la valeur planifiée, de la valeur acquise et du coût réel" width="720"><br/>
+  <sub><b>Courbes en S</b> : PV, EV et AC jusqu'au mois 9 ; le losange rouge est l'EAC (82,7 M MAD).</sub>
+</p>
+
+<p align="center">
+  <img src="docs/img/chemin_critique.gif" alt="Animation : le diagramme de Gantt se construit lot par lot, puis les activités critiques passent au rouge" width="720"><br/>
+  <sub><b>Chemin critique</b> : le Gantt se construit lot par lot ; les 15 activités critiques (rouge) fixent les 78 semaines.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/img/monte_carlo_convergence.gif" alt="Animation : histogramme de la VAN qui se construit de 30 à 10 000 tirages" width="720"><br/>
+  <sub><b>Monte Carlo</b> : l'histogramme de la VAN se construit tirage après tirage ; P(VAN &lt; 0) se stabilise à 46,4 %.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/img/risques_avant_apres.gif" alt="Animation : les 25 risques glissent de leur cellule inhérente vers leur cellule résiduelle dans la matrice 5 par 5" width="720"><br/>
+  <sub><b>Risques</b> : les 25 risques glissent de leur cellule inhérente à leur cellule résiduelle ; 5 risques critiques avant réponse, 2 après.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/img/van_scenarios.gif" alt="Animation : VAN cumulée actualisée selon les scénarios pessimiste, central et optimiste" width="720"><br/>
+  <sub><b>Création de valeur</b> : flux cumulés actualisés des trois scénarios ; le point d'arrivée est la VAN.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/img/tornado_sensibilite.gif" alt="Animation : diagramme tornado de sensibilité de la VAN" width="720"><br/>
+  <sub><b>Sensibilité</b> : le prix domine (de −8,8 à +26,7 M MAD pour ±10 %) ; le retard de mise en service pèse le moins.</sub>
+</p>
 
 ---
 
