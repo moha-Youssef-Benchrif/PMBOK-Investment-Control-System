@@ -250,7 +250,7 @@ Les dix graphiques **interactifs** (Plotly, au format HTML) sont dans [`05_Visua
 | [`05_Visualisations`](05_Visualisations) | 49 figures PNG et SVG, 10 graphiques HTML interactifs | présentations, articles |
 | [`06_Plotly_Dash`](06_Plotly_Dash) | application web (16 modules), 39 tests pytest, [README dédié](06_Plotly_Dash/README.md) | exploration interactive |
 | [`07_Documentation`](07_Documentation) | [guide utilisateur](07_Documentation/Guide_Utilisateur.pdf), [documentation technique](07_Documentation/Documentation_Technique.pdf), [rapport de validation](07_Documentation/Rapport_Validation.pdf) | prise en main et audit |
-| [`08_Scripts_Generation`](08_Scripts_Generation) | scripts qui régénèrent les livrables depuis le noyau de calcul | reproductibilité |
+| [`08_Scripts_Generation`](08_Scripts_Generation) | scripts qui régénèrent les livrables depuis le noyau de calcul, dont [`make_gifs.py`](08_Scripts_Generation/make_gifs.py) pour les animations du README (≈ 2 min) | reproductibilité |
 
 **Par où commencer ?** Le [guide utilisateur](07_Documentation/Guide_Utilisateur.pdf), puis le [rapport de validation](07_Documentation/Rapport_Validation.pdf) (ce qui a été testé, ce qui ne l'a pas été, les hypothèses à valider).
 
