@@ -212,6 +212,8 @@ flowchart TD
 
 #### 3. Structure du classeur Excel PMIS (32 feuilles)
 
+Le classeur suit l'ordre des domaines : on saisit les hypothèses (cellules jaunes), les feuilles intermédiaires calculent, les feuilles de pilotage restituent.
+
 ```mermaid
 flowchart TD
     subgraph A["Accueil"]
@@ -241,13 +243,8 @@ flowchart TD
     subgraph I["Contrôle"]
         I1["Audit_Initial<br/>Controles<br/>Dictionnaire"]
     end
-    A --> B --> C --> D --> E
-    B --> F
-    B --> G
-    D --> H
-    E --> H
-    F --> H
-    G --> H
+    A --> B & C & D & E & F & G
+    B & C & D & E & F & G --> H
     H --> I
 ```
 
