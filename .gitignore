@@ -13,3 +13,4 @@ Thumbs.db
 
 # Archives générées (le dépôt contient déjà les fichiers sources)
 *.zip
+R.pkl
