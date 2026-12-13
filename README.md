@@ -1,5 +1,7 @@
 # PMBOK_Investment_Control_System
 
+[![Licence : MIT](https://img.shields.io/github/license/moha-Youssef-Benchrif/PMBOK-Investment-Control-System?label=licence)](LICENSE)
+
 Pilotage intégré et optimisation de la performance d'un projet d'investissement (cas fictif : entrepôt logistique de 15 000 m², Tanger) selon les 10 domaines du PMBOK® 6e édition. **Toutes les données sont fictives.**
 
 | Dossier | Contenu |
