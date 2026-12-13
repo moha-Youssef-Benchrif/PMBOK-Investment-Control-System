@@ -6,6 +6,15 @@ from services import data_service as dsv
 
 def test_sixteen_modules(dash_app):
     assert len(A.PAGES) == 16 and all(hasattr(m, "layout") for m in A.PAGES.values())
+    # régression du composant tableau : la couleur de statut doit venir APRÈS le zébrage (la dernière règle qui correspond l'emporte)
+    import pandas as pd
+    from components.ui import table
+    t = table(pd.DataFrame({"id": ["a", "b"], "status": ["CRITIQUE", "OK"]}), status_col="status").children
+    rules = t.style_data_conditional
+    zebra = [i for i, c in enumerate(rules) if c["if"].get("row_index") == "odd"]
+    status = [i for i, c in enumerate(rules) if "filter_query" in c["if"]]
+    assert zebra and status and max(zebra) < min(status)
+    assert [c["id"] for c in t.columns] == ["id", "status"] and [c["name"] for c in t.columns] == ["Réf.", "Statut"]
 
 
 @pytest.mark.parametrize("scen", dsv.SCENARIOS)

@@ -45,14 +45,19 @@ def section(title, *children, sub=None):
     return html.Div([html.H2(title), html.P(sub, className="sub") if sub else None, *children], className="page")
 
 
+HEADERS_FR = {"id": "Réf.", "domain": "Domaine", "indicator": "Indicateur", "value": "Valeur", "status": "Statut", "recommendation": "Action recommandée", "warn": "Seuil attention", "crit": "Seuil critique",
+              "name": "Libellé", "category": "Catégorie", "p_inh": "P. inhérente", "p_res": "P. résiduelle", "score": "Score inhérent", "score_res": "Score résiduel",
+              "emv_inh": "EMV inhérente", "emv_res": "EMV résiduelle", "strategy": "Stratégie", "owner": "Responsable"}
+
+
 def table(df: pd.DataFrame, page_size=12, status_col=None, id=None, fmt=None, height=None):
     df = df.copy()
-    cols = [{"name": str(c), "id": str(c)} for c in df.columns]
+    cols = [{"name": HEADERS_FR.get(str(c), str(c)), "id": str(c)} for c in df.columns]   # libellé affiché ; l'identifiant reste le nom de colonne
     data = df.round(4).astype(object).where(df.notna(), None).to_dict("records")
-    cond = []
+    cond = [{"if": {"row_index": "odd"}, "backgroundColor": "rgba(148,163,184,.12)"}]   # zébrage en premier : la dernière règle qui correspond l'emporte
     if status_col:
         for k, c in STATUS_COLOR.items():
             cond.append({"if": {"filter_query": f'{{{status_col}}} = "{k}"', "column_id": status_col}, "backgroundColor": c, "color": "white", "fontWeight": "bold", "textAlign": "center"})
     return html.Div(dash_table.DataTable(data=data, columns=cols, page_size=page_size, sort_action="native", filter_action="native", style_table={"overflowX": "auto", "maxHeight": height} if height else {"overflowX": "auto"},
                                         style_header={"backgroundColor": "#0B1220", "color": "white", "fontWeight": "bold", "border": "0"}, style_cell={"padding": "6px 8px", "fontFamily": "Segoe UI, Calibri", "fontSize": "13px", "textAlign": "left", "backgroundColor": "transparent", "color": "inherit", "border": "0", "borderBottom": "1px solid #CBD5E1", "maxWidth": "420px", "whiteSpace": "normal", "height": "auto"},
-                                        style_data_conditional=cond + [{"if": {"row_index": "odd"}, "backgroundColor": "rgba(148,163,184,.12)"}], **({"id": id} if id else {})), className="card")
+                                        style_data_conditional=cond, **({"id": id} if id else {})), className="card")

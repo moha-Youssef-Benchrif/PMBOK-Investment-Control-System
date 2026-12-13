@@ -9,7 +9,7 @@ ID, TITLE = "montecarlo", "15. Monte Carlo"
 
 def _figs(df, summ, theme):
     v = df.npv / 1e6; f1 = go.Figure(go.Histogram(x=v, nbinsx=60, marker_color="#2563EB")); [f1.add_vline(x=float(np.percentile(v, q)), line_dash="dash", annotation_text=f"P{q}") for q in (10, 50, 90)]; f1.add_vline(x=0, line_color="#EF4444")
-    c = np.sort(df.final_cost.values) / 1e6; f2 = go.Figure(go.Scatter(x=c, y=np.arange(1, len(c) + 1) / len(c), line=dict(color="#F59E0B", width=3))); f2.add_vline(x=88, line_dash="dash", annotation_text="baseline 88 M"); f2.add_vline(x=90, line_dash="dot", annotation_text="enveloppe 90 M")
+    c = np.sort(df.final_cost.values) / 1e6; f2 = go.Figure(go.Scatter(x=c, y=np.arange(1, len(c) + 1) / len(c), line=dict(color="#F59E0B", width=3))); f2.add_vline(x=88, line_dash="dash", annotation_text="baseline 88 M", annotation_position="top left"); f2.add_vline(x=90, line_dash="dot", annotation_text="enveloppe 90 M", annotation_position="top right")
     kp = kpi_row([(pc(summ["p_npv_neg"], 1), "P(VAN < 0)", "#EF4444"), (mm(df.npv.mean(), 2), "VAN moyenne (M MAD)", "#2563EB"), (mm(float(np.percentile(df.npv, 10)), 2), "VAN P10", "#EF4444"), (pc(summ["p_cost_gt_baseline"], 1), "P(coût > 88 M)", "#F59E0B"), (mm(summ["contingency_p80"], 2), "contingence P80 (M)", "#F59E0B"), (mm(summ["contingency_p90"], 2), "contingence P90 (M)", "#F59E0B"), (pc(summ["p_delay_gt3m"], 0), "P(retard > 3 mois)", "#F59E0B"), (f"{summ['n']:,}".replace(",", " "), "tirages (graine " + str(summ["seed"]) + ")", "#64748B")])
     return html.Div([kp, html.Div([graph(f1, theme, title="Distribution de la VAN (M MAD)", height=400), graph(f2, theme, title="Fonction de répartition du coût final (M MAD)", height=400)], className="grid2")])
 
